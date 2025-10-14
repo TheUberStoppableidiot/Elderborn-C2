@@ -1706,7 +1706,7 @@ dynast_claim_title_interaction = {
 				}
 			}
 		}
-
+		
 		# If we're a clan this interaction affects unity
 		add_clan_unity_interaction_effect = {
 			CHARACTER = scope:actor
@@ -1900,18 +1900,6 @@ dynast_legitimize_bastard_interaction = {
 					trigger_event = bastard_interaction.0010
 				}
 			}
-
-			scope:actor = {
-				if = {
-					limit = {
-						has_character_modifier = oath_of_children
-					}
-					hidden_effect = {
-						remove_character_modifier = oath_of_children
-						add_character_modifier = oath_of_children
-					}
-				}
-			}
 		}
 	}
 }
@@ -1967,7 +1955,7 @@ send_to_varangian_guard_interaction = {
 			is_busy_in_events_localised = yes
 			is_ruler = no
 			is_adult = yes
-			is_married = no
+
 			NOT = {
 				has_trait = varangian
 			}

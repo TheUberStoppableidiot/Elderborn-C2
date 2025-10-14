@@ -23,36 +23,15 @@ offer_vassalization_interaction = {
 		scope:recipient = {
 			NOT = { this = scope:actor }
 			is_playable_character = yes
-			OR = {
-				AND = {
-					is_independent_ruler = yes
-					is_tributary = no
-				}
-				is_tributary_of_suzerain_or_above = scope:actor
-			}
+			is_independent_ruler = yes
 			highest_held_title_tier < scope:actor.highest_held_title_tier
-			NOR = { 
-				government_has_flag = cannot_be_vassal_or_liege 
-				government_has_flag = government_is_herder
-			}
+			NOT = { government_has_flag = cannot_be_vassal_or_liege }
 		}
-		#EK DISABLED: Temujin who?
-		# Temujin cannot make Jamukha his subject once he leaves him
-		#NOT = {
-		#	scope:actor = {
-		#		has_variable = had_mpo_temujin_flavor_0010
-		#		var:had_mpo_temujin_flavor_0010 ?= scope:recipient
-		#	}
-		#}
 	}
 
 	is_valid_showing_failures_only = {
-		scope:actor = {
-			is_confederation_member = no
-		}
 		scope:recipient = {
 			is_at_war = no
-			is_confederation_member = no
 
 			custom_description = {
 				text = was_recently_granted_independence
@@ -72,15 +51,8 @@ offer_vassalization_interaction = {
 		# Diplo-vassalize a kingdom: Requires Land Grants / Fame lvl 5
 		# Rightful Ownership: Increases the acceptance
 		# NOTE: Dynasty heads can always ask dynasty members, House Heads have a slight bonus
-		# Suzerains can vassalize tributaries
 		OR = {
 			scope:actor = { has_perk = true_ruler_perk }
-			custom_description = {
-				scope:recipient = { suzerain = scope:actor }
-				text = subject_is_tributary_object
-				subject = scope:actor
-				object = scope:recipient
-			}
 			custom_description = {
 				OR = {
 					AND = {
@@ -220,25 +192,13 @@ offer_vassalization_interaction = {
 		#	add = 20
 		#}
 		
-		# OBEDIENCE
-		modifier = {
-			desc = obedient_interaction_reason
-			trigger = {
-				is_obedient_to = scope:actor
-			}
-			add = 20
-		}
 
 		modifier = { # Cultural Acceptance
 			add = offer_vassalage_acceptance_value
 			desc = cultural_acceptance_interaction_reason
 			trigger = {
 				scope:actor = {
-					NOR = {
-						has_same_culture_as = scope:recipient
-						government_has_flag = government_is_nomadic # Nomads do not care about Culture
-						has_trait = nomadic_philosophy
-					}
+					NOT = { has_same_culture_as = scope:recipient }
 					culture = {
 						cultural_acceptance = { target = scope:recipient.culture value <= 90 }
 					}
@@ -250,12 +210,6 @@ offer_vassalization_interaction = {
 		modifier = { #Different faith, no pluralism.
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
-				scope:actor = {
-					NOR = { # Nomads do not care about Faith
-						government_has_flag = government_is_nomadic
-						has_trait = nomadic_philosophy
-					}
-				}
 				scope:recipient = {
 					NOR = { #Of two different faiths AND the potential vassal's faith is not pluralistic.
 						faith = scope:actor.faith
@@ -293,12 +247,6 @@ offer_vassalization_interaction = {
 		modifier = { #Different faith, pluralism.
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
-				scope:actor = {
-					NOR = { # Nomads do not care about Faith
-						government_has_flag = government_is_nomadic
-						has_trait = nomadic_philosophy
-					}
-				}
 				scope:recipient = {
 					NOT = {
 						faith = scope:actor.faith
@@ -339,12 +287,6 @@ offer_vassalization_interaction = {
 		modifier = { #Different faith, both have pluralism.
 			desc = offer_vassalization_interaction_aibehavior_differentfaith_tt
 			trigger = {
-				scope:actor = {
-					NOR = { # Nomads do not care about Faith
-						government_has_flag = government_is_nomadic
-						has_trait = nomadic_philosophy
-					}
-				}
 				scope:recipient = {
 					NOT = {
 						faith = scope:actor.faith
@@ -467,42 +409,6 @@ offer_vassalization_interaction = {
 			}
 			add = -20
 		}
-		modifier = { # I am Nomadic and you are Nomadic
-			desc = interaction_is_nomadic
-			trigger = {
-				scope:recipient = {
-					government_has_flag = government_is_nomadic
-				}
-				scope:actor = {
-					government_has_flag = government_is_nomadic
-				}
-			}
-			add = -50
-		}
-		modifier = { # I am Nomadic and you are not
-			desc = interaction_nomadic_vs_nonnomadic
-			trigger = {
-				scope:recipient = {
-					government_has_flag = government_is_nomadic
-				}
-				scope:actor = {
-					NOT = { government_has_flag = government_is_nomadic }
-				}
-			}
-			add = -75
-		}
-		modifier = { # You are Nomadic and I am not
-			desc = interaction_nonnomadic_vs_nomadic
-			trigger = {
-				scope:actor = {
-					government_has_flag = government_is_nomadic
-				}
-				scope:recipient = {
-					NOT = { government_has_flag = government_is_nomadic }
-				}
-			}
-			add = -75
-		}
 		modifier = { # Isolationist tradition #EK EDIT: pointed to a parameter instead for use with several isolationist traditions
 			desc = isolationist_reason
 			trigger = {
@@ -523,7 +429,7 @@ offer_vassalization_interaction = {
 		}
 		#EK ADDITION
 		modifier = { # EK EDIT: non-Dunmer aren't so eager to become part of Great Houses
-			desc = great_house_vassalage_reason_negative
+			desc = great_house_vassalage_reason
 			trigger = {
 				scope:actor = { is_great_house_head = yes }
 				scope:recipient.culture = {
@@ -531,51 +437,6 @@ offer_vassalization_interaction = {
 				}
 			}
 			add = -30
-		}
-		modifier = { # House Dunmer who aren't part of a Great House are more eager to join one, depending on their culture
-			desc = great_house_vassalage_reason_positive
-			trigger = {
-				AND = {
-					scope:actor = { has_title = title:k_redoran }
-					scope:recipient.culture = {
-						has_cultural_tradition = tradition_bulwark_of_the_west
-					}
-				}
-				AND = {
-					scope:actor = { has_title = title:k_hlaalu }
-					scope:recipient.culture = {
-						has_cultural_tradition = tradition_pursuit_of_wealth
-					}
-				}
-				AND = {
-					scope:actor = { has_title = title:k_indoril }
-					scope:recipient.culture = {
-						OR = {
-							has_cultural_tradition = tradition_ordination_of_war
-							has_cultural_tradition = tradition_garden_of_veloth
-						}
-					}
-				}
-				AND = {
-					scope:actor = { has_title = title:k_dres }
-					scope:recipient.culture = {
-						OR = {
-							has_cultural_tradition = tradition_deshaan_agronomy
-							has_cultural_tradition = tradition_cunning_contempt
-						}
-					}
-				}
-				AND = {
-					scope:actor = { has_title = title:k_telvanni }
-					scope:recipient.culture = {
-						OR = {
-							has_cultural_tradition = tradition_cynical_believers
-							has_cultural_tradition = tradition_parliament_of_bugs
-						}
-					}
-				}
-			}
-			add = 50
 		}
 		modifier = { # EK EDIT: White Gold increases Vasall Limit
 			desc = white_gold_tower_vassalage_reason
@@ -872,17 +733,17 @@ offer_vassalization_interaction = {
 		modifier = { #Illegitimacy modifier.
 			desc = offer_vassalization_interaction_aibehavior_illegitimate_tt
 			trigger = {
-				scope:actor = {
-					OR = {
-						AND = {
+				OR = {
+					AND = {
+						scope:actor = {
 							has_trait = bastard
-							scope:recipient = {
-								faith = { NOT = { has_doctrine = doctrine_bastardry_none } }
-							}
 						}
-						has_trait = denounced
-						has_trait = disinherited
+						scope:recipient = {
+							faith = { NOT = { has_doctrine = doctrine_bastardry_none } }
+						}
 					}
+					has_trait = denounced
+					has_trait = disinherited
 				}
 			}
 			add = -10
@@ -1301,14 +1162,11 @@ offer_vassalization_interaction = {
 	# EK ADDITION
 	# nothing for non-feudal, but with vassal contracts
 	send_option = {
-		is_shown = {
+		is_shown = { 
 			scope:recipient = { 
 				government_has_vassal_contract = yes
-				NOR = {
-					government_has_flag = government_is_feudal
-					government_has_flag = government_is_autocracy
-				}
-			}
+				NOT = { government_has_flag = government_is_feudal }
+			} 
 		}
 		flag = no_exemption
 		localization = no_exemption_autocracy
@@ -1321,8 +1179,7 @@ offer_vassalization_interaction = {
 			scope:recipient = {
 				# EK EDIT: other govs might wanna use this
 				#government_has_flag = government_is_feudal
-				government_has_vassal_contract = yes
-				NOT = { government_has_flag = government_is_autocracy }
+				government_has_vassal_contract = yes 
 			}
 		}
 		is_valid = {
@@ -1340,7 +1197,6 @@ offer_vassalization_interaction = {
 				# EK EDIT: other govs might wanna use this
 				#government_has_flag = government_is_feudal
 				government_has_vassal_contract = yes 
-				NOT = { government_has_flag = government_is_autocracy }
 			}
 		}
 		is_valid = {
@@ -1357,7 +1213,6 @@ offer_vassalization_interaction = {
 				# EK EDIT: other govs might wanna use this
 				#government_has_flag = government_is_feudal
 				government_has_vassal_contract = yes
-				NOT = { government_has_flag = government_is_autocracy }
 			}
 		}
 		is_valid = {
@@ -1482,12 +1337,17 @@ offer_vassalization_interaction = {
 
 		# AI prefers to receive higher obligations from their vassals when possible.
 		modifier = {
-			factor = 3
+			add = 2
+			scope:low_obligations = yes
+		}
+
+		modifier = {
+			add = 3
 			scope:normal_obligations = yes
 		}
 
 		modifier = {
-			factor = 4
+			add = 4
 			scope:high_obligations = yes
 		}
 
@@ -1548,7 +1408,6 @@ offer_fealty_interaction = {
 			is_landed = yes
 			is_independent_ruler = yes # You have to be independent - This check exists to prevent a lot of edge-cases where you can change liege
 			NOT = { government_has_flag = cannot_be_vassal_or_liege }
-			is_confederation_member = no
 		}
 	}
 
@@ -1641,9 +1500,7 @@ offer_fealty_interaction = {
 		modifier = { # I am a King!
 			desc = offer_fealty_interaction_aibehavior_amkingtier_tt
 			trigger = {
-				scope:actor = {
-					highest_held_title_tier >= tier_kingdom
-				}
+				scope:actor = { highest_held_title_tier = tier_kingdom }
 			}
 			add = -10
 		}
@@ -1753,51 +1610,6 @@ offer_fealty_interaction = {
 				}
 			}
 		}
-		modifier = { # Great Houses are eager to consolidate House Dunmer of their culture
-			desc = great_house_fealty_reason_positive
-			trigger = {
-				AND = {
-					scope:recipient = { has_title = title:k_redoran }
-					scope:actor.culture = {
-						has_cultural_tradition = tradition_bulwark_of_the_west
-					}
-				}
-				AND = {
-					scope:recipient = { has_title = title:k_hlaalu }
-					scope:actor.culture = {
-						has_cultural_tradition = tradition_pursuit_of_wealth
-					}
-				}
-				AND = {
-					scope:recipient = { has_title = title:k_indoril }
-					scope:actor.culture = {
-						OR = {
-							has_cultural_tradition = tradition_ordination_of_war
-							has_cultural_tradition = tradition_garden_of_veloth
-						}
-					}
-				}
-				AND = {
-					scope:recipient = { has_title = title:k_dres }
-					scope:actor.culture = {
-						OR = {
-							has_cultural_tradition = tradition_deshaan_agronomy
-							has_cultural_tradition = tradition_cunning_contempt
-						}
-					}
-				}
-				AND = {
-					scope:recipient = { has_title = title:k_telvanni }
-					scope:actor.culture = {
-						OR = {
-							has_cultural_tradition = tradition_cynical_believers
-							has_cultural_tradition = tradition_parliament_of_bugs
-						}
-					}
-				}
-			}
-			add = 50
-		}
 		#EK ADDITION END
 
 		modifier = { # Claimant modifier.
@@ -1899,43 +1711,6 @@ offer_fealty_interaction = {
 			scope:religious_exemption_clan = yes
 			desc = CONTRACT_RELIGIOUS_EXEMPTION_REASON
 		}
-		# EP3
-		modifier = { # cowed from an emperor's impressive visit
-			add = 10
-			desc = speaks_same_language_interaction_reason
-			trigger = {
-				scope:actor = {
-					knows_language_of_culture = scope:recipient.culture
-				}
-			}
-		}
-		#Confederation wants same-culture rulers
-		modifier = {
-			add = 100
-			desc = CONFEDERATION_CULTURE_REASON
-			scope:recipient = {
-				is_confederation_member = yes
-				culture = {
-					this = scope:actor.culture
-				}
-			}
-		}
-		
-		#EK DISABLED: no greatest of khans
-		#Greatest of Khans and Mongol Emperor would prefer submission with tribute
-		#modifier = {
-		#	add = -150
-		#	desc = GOK_PREFER_SUBMISSION
-		#	scope:recipient = {
-		#		highest_held_title_tier >= tier_empire
-		#		any_owned_story = {
-		#			OR = {
-		#				story_type = story_mongol_invasion
-		#				story_type = story_greatest_of_khans
-		#			}
-		#		}
-		#	}
-		#}
 		# EK ADDITION: autocracy
 		modifier = {
 			add = {
@@ -1978,6 +1753,16 @@ offer_fealty_interaction = {
 			desc = CONTRACT_RELIGIOUS_CULTURAL_TAXATION_REASON
 		}
 		# EK ADDITION END
+		# EP3
+		modifier = { # cowed from an emperor's impressive visit
+			add = 10
+			desc = speaks_same_language_interaction_reason
+			trigger = {
+				scope:actor = {
+					knows_language_of_culture = scope:recipient.culture
+				}
+			}
+		}
 	}
 
 	# Low starting obligations
@@ -2159,60 +1944,6 @@ offer_fealty_interaction = {
 				custom_tooltip = will_change_from_administrative_tt
 				custom_tooltip = will_lose_administrative_government_type_tt
 			}
-			if = {
-				limit = {
-					scope:recipient = {
-						is_confederation_member = yes
-					}
-				}
-				if = {
-					limit = {
-						government_has_flag = government_is_nomadic
-					}
-					add_character_modifier = {
-						modifier = mpo_confederation_member_modifier
-						years = 5
-					}
-					every_vassal_or_below = {
-						limit = {
-							highest_held_title_tier >= tier_county
-							government_has_flag = government_is_nomadic
-						}
-						add_character_modifier = {
-							modifier = mpo_confederation_member_modifier
-							years = 5
-						}
-					}
-				}
-				
-				add_character_flag = {
-					flag = new_confederate
-					years = 3
-				}
-				every_vassal_or_below = {
-					limit = {
-						highest_held_title_tier >= tier_county
-					}
-					add_character_flag = {
-						flag = new_confederate
-						years = 3
-					}
-				}
-			}
-			
-			# If you have a suzerain, they will get a lower opinion of you for not paying tribute anymore
-			suzerain ?= {
-				if = {
-					limit = {
-						this != scope:actor
-						this != scope:recipient
-					}
-					add_opinion = {
-						modifier = tributary_ceased_payments_opinion
-						target = scope:actor
-					}
-				}
-			}
 		}
 		scope:recipient = {
 			if = {
@@ -2242,9 +1973,6 @@ offer_fealty_interaction = {
 		}
 	}
 
-	on_intermediary_accept = {
-	}
-	
 	on_decline = {
 		scope:actor = {
 			trigger_event = char_interaction.0011
@@ -2483,9 +2211,6 @@ grant_independence_interaction = {
 	desc = grant_independence_interaction_desc
 
 	is_shown = {
-		scope:actor = {
-			is_confederation_member = no
-		}
 		scope:recipient = {
 			is_vassal_of = scope:actor
 		}
@@ -2523,13 +2248,7 @@ grant_independence_interaction = {
 				# Always possible
 			}
 			trigger_else = {
-				NOT = { #Cannot be used against de jure vassals
-					scope:recipient.primary_title = {
-						any_this_title_or_de_jure_above = {
-							holder = scope:actor
-						}
-					}
-				}
+
 			}
 			
 		}
