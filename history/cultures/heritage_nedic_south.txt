@@ -18,7 +18,4 @@
 	discover_innovation = innovation_steel_spearhead
 	discover_innovation = innovation_horse_breeding
 	discover_innovation = innovation_might_makes_right
-
-	discover_innovation = innovation_primogeniture
-	discover_innovation = innovation_heraldry
 }
