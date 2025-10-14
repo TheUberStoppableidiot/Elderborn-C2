@@ -98,7 +98,7 @@ innovation_guar = {
 		}
 	}
 
-	unlock_maa = nixhound_riders
+	unlock_maa = kagouti_riders
 
 	flag = global_maa
 	flag = light_cavalry_maa
@@ -142,7 +142,12 @@ innovation_bloodforged_arms = {
 	icon = @witch_knight
 
 	potential = {
-		always = no
+		OR = {
+			this = culture:reachfolk
+			any_parent_culture_or_above = {
+				this = culture:reachfolk
+			}
+		}	
 	}
 
 	unlock_maa = witch_knight
