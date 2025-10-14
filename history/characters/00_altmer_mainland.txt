@@ -1,0 +1,1770 @@
+﻿######################
+###High Rock Altmer###
+######################
+
+##Direnni Dynasty (dyn_direnni)
+
+#House Direnni
+
+direnni_100 = {
+	name = "Asliel" #Lore
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	
+	5.1.1 = { birth = yes }
+	250.1.1 = { death = yes }
+}
+
+direnni_101 = {
+	name = "Cygnus" #Lore
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = alinor
+	female = yes
+	trait = lifespan_3
+	
+	father = direnni_100
+	
+	200.1.1 = { birth = yes }
+	250.1.1 = { give_nickname = nick_the_swan }
+	462.1.1 = { death = yes }
+}
+
+direnni_101b = {
+	name = "Corvus" #Lore
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	
+	father = direnni_100
+	
+	215.1.1 = { birth = yes }
+	600.1.23 = { death = yes }
+}
+
+direnni_101b1 = {
+	name = "Lauriel" #Lore
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = twin
+	female = yes
+	
+	father = direnni_101b
+	
+	320.1.1 = { birth = yes }
+	602.7.3 = { death = { death_reason = death_duel killer = direnni_101b2 } }
+}
+
+direnni_101b2 = {
+	name = "Selenwe" #Lore
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = twin
+	female = yes
+	
+	father = direnni_101b
+	
+	320.1.1 = { birth = yes }
+	650.1.1 = { death = yes }
+}
+
+direnni_101b2b = {
+	name = "Selenwe"
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = line_of_x
+	disallow_random_traits = yes
+	diplomacy = 0
+	martial = 0
+	stewardship = 0
+	intrigue = 0
+	learning = 0
+	prowess = 0
+	
+	mother = direnni_101b2
+	
+	640.1.1 = { birth = yes }
+	1000.1.1 = { give_nickname = nick_line_of }
+	3100.1.1 = { death = yes }
+}
+
+direnni_101c = {
+	name = "Calani" #Lore
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	father = direnni_100
+	
+	230.1.1 = { birth = yes }
+	502.1.1 = { death = yes }
+}
+
+direnni_102 = {
+	name = "Ryain" #Lore
+	dynasty = dyn_direnni
+	religion = auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	mother = direnni_101
+	
+	300.1.1 = { birth = yes }
+	527.1.1 = { death = yes }
+}
+
+direnni_103 = {
+	name = "Aiden" #Lore
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	mother = direnni_101
+	
+	325.1.1 = { birth = yes }
+	632.1.1 = { death = yes }
+}
+
+direnni_104 = {
+	name = "Raven" #Lore
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	mother = direnni_101c
+	
+	315.1.1 = { birth = yes }
+	612.1.1 = { death = yes }
+}
+
+direnni_101d = {
+	name = "Alande"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	female = yes
+	trait = lifespan_3
+	father = direnni_100
+	236.1.1 = { birth = yes }
+	270.1.1 = { add_spouse = direnni_101d_husband }
+	490.1.1 = { death = yes }
+}
+
+direnni_101d_husband = {
+	name = "Abillnukal"
+	religion = druid_circles
+	culture = galen
+	trait = lifespan_magic_1
+	230.1.1 = { birth = yes }
+	342.1.1 = { death = yes }
+}
+
+direnni_900b = {
+	name = "Raven"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	trait = line_of_x
+	disallow_random_traits = yes
+	diplomacy = 0
+	martial = 0
+	stewardship = 0
+	intrigue = 0
+	learning = 0
+	prowess = 0
+	
+	mother = direnni_104
+	# HistoryToDo:
+	# Have Daggerfall descend from Raven, have Balfiera descend from Ryain
+	# Have Markarth(?) descend from Aiden
+	
+	610.1.1 = { birth = yes }
+	700.1.1 = { give_nickname = nick_line_of }
+	2780.1.1 = { death = yes }
+}
+
+direnni_996 = {
+	name = "Merormo"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	father = direnni_900b
+	
+	2776.1.1 = { birth = yes }
+	3002.1.1 = { death = yes }
+}
+
+direnni_997 = {
+	name = "Helemil"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	father = direnni_996
+	
+	2850.1.1 = { birth = yes }
+	3016.1.1 = { death = yes }
+}
+
+direnni_997b = {
+	name = "Pelladil" #Lore
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	
+	father = direnni_996
+	
+	2862.1.1 = { birth = yes }
+	2900.1.1 = {
+		effect = {
+			add_trait = lifespan_magic_5
+			add_character_flag = artificial_lifespan
+			add_character_flag = natural_lifespan_4
+		}
+	}
+	3359.2.18 = { employer = south_argonia_1000 }
+	3406.1.1 = { death = yes }
+}
+
+direnni_998 = {
+	name = "Peregrine" #Lore
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	father = direnni_997
+	
+	2913.1.1 = { birth = yes }
+	3154.1.1 = { death = yes }
+}
+
+direnni_998b = {
+	name = "Ingerien" # Lore, Lady Thorn from ESO
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	trait = education_learning_3
+	trait = greedy
+	trait = patient
+	trait = vengeful
+	trait = loyal
+	trait = beauty_bad_3
+	trait = sign_shadow
+
+	father = direnni_900b
+	
+	950.5.3 = { birth = yes }
+	1030.1.1 = { 
+		trait = disinherited 
+		trait = vampire_character
+		employer = saran_1000 # we don't have castle thorn, so this is the second best
+		effect = {
+			set_immortal_age = 50
+			substitute_lifespan_by_immortality_effect = yes
+		}
+	}
+	3503.1.1 = { death = yes }
+}
+
+direnni_999 = {
+	name = "Hesolmo"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	mother = direnni_998
+	
+	3017.1.1 = { birth = yes }
+	3230.1.1 = { add_spouse = direnni_999_wife }
+	3310.1.1 = { death = yes }
+}
+
+direnni_999_wife = {
+	name = "Aressea"
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	
+	3023.1.1 = { birth = yes }
+	3317.1.1 = { death = yes }
+}
+
+direnni_999b = {
+	name = "Nenaron"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	mother = direnni_998
+	
+	3045.1.1 = { birth = yes }
+	3293.1.1 = { death = yes }
+}
+
+direnni_999b1 = {
+	name = "Camandil"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+
+	trait = education_diplomacy_2
+	trait = just
+	trait = gluttonous
+	trait = brave
+	trait = sign_shadow
+	
+	father = direnni_999b
+	
+	3201.5.24 = { birth = yes }
+	3362.1.1 = { death = yes }
+}
+
+direnni_999c1 = {
+	name = "Maalanrie"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	father = direnni_999b
+	
+	3290.1.1 = { birth = yes }
+	3505.1.1 = { death = yes }
+}
+
+direnni_999c2 = {
+	name = "Parmon"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	mother = direnni_999c1
+	
+	3337.1.1 = { birth = yes }
+	3615.1.1 = { death = yes }
+}
+
+direnni_1000 = {
+	name = "Ancotar"
+	dna = direnni_1000_dna_entry
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	father = direnni_999
+	mother = direnni_999_wife
+
+	trait = education_diplomacy_4
+	trait = arcana_good_2
+	trait = education_magic_1
+
+	trait = just
+	trait = content
+	trait = compassionate
+	trait = diligent #4 traits intentional here
+	trait = sign_steed
+	
+	3248.6.29 = { birth = yes }
+	3290.1.1 = {
+		effect = { learn_language = language_ayleidoon }
+	}
+	3291.1.1 = { add_spouse = bondolesel_18_sister }
+	3278.1.1 = {
+		effect = { #for error purposes, perks gotta be given like this
+			learn_language = language_bretic
+			add_destruction_perk_effect = { LEVEL = 2 }
+			add_restoration_perk_effect = { LEVEL = 1 }
+			add_conjuration_perk_effect = { LEVEL = 3 }
+			add_alteration_perk_effect = { LEVEL = 1 }
+		}
+	}
+	3330.1.1 = {
+		effect = {
+			add_secret = {
+				type = secret_murder
+				target = character:rielle_998
+			}
+		}
+	}
+	3498.1.1 = { death = yes }
+	
+	portrait_override={
+			portrait_modifier_overrides={
+				custom_beards=male_beard_mena_04
+				custom_hair=male_hair_western_09
+			}
+		}
+}
+
+direnni_1000b = {
+	name = "Beredalmo" #Lore
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	trait = education_learning_4
+	trait = patient
+	trait = arrogant
+	trait = content
+
+	trait = shrewd
+	
+	father = direnni_999
+	mother = direnni_999_wife
+	
+	3260.1.1 = { birth = yes }
+	3300.1.1 = {
+		trait = scholar
+		trait = gallivanter
+	}
+	3350.1.1 = { give_nickname = nick_the_signifier }
+	3550.1.1 = { death = yes }
+	portrait_override={
+		portrait_modifier_overrides={
+			custom_hair=male_hair_fp1_04
+		}
+	}
+}
+
+direnni_1000b1 = {
+	name = "Calanye"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	trait = twin
+	female = yes
+	
+	father = direnni_1000b
+	
+	3299.1.1 = { birth = yes }
+	3427.1.1 = { death = yes }
+}
+
+direnni_1000b1a = {
+	name = "Cararilde"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	mother = direnni_1000b1
+	
+	3335.1.1 = { birth = yes }
+	3561.1.1 = { death = yes }
+}
+
+direnni_1000b2 = {
+	name = "Arantar"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	trait = twin
+	
+	father = direnni_1000b
+	
+	3299.1.1 = { birth = yes }
+	3310.1.1 = {
+		effect = {
+			learn_language = language_bretic
+		}
+	}
+	3438.1.1 = { death = yes }
+}
+
+direnni_1000c = {
+	name = "Strigia" #Owl to keep the bird theme going
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	father = direnni_999
+	mother = direnni_999_wife
+
+	trait = forgiving
+	trait = stubborn
+	trait = compassionate
+	trait = education_stewardship_2
+	trait = disinherited
+	trait = sign_tower
+	
+	3240.10.14 = { birth = yes }
+	3300.1.1 = { trait = schemer }
+	# 3254 marries rielle_997
+	3550.1.1 = { death = yes }
+	portrait_override={
+		portrait_modifier_overrides={
+			custom_hair=female_hair_fp2_iberian_muslim_01_common
+		}
+	}
+}
+
+direnni_1001 = {
+	name = "Aldaril"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	trait = education_magic_2
+	trait = education_intrigue_3
+	trait = vengeful
+	trait = ambitious
+	trait = honest
+	trait = adulterer
+	trait = sign_mage
+	
+	father = direnni_1000
+	mother = bondolesel_18_sister
+	
+	3309.1.1 = { birth = yes 
+		effect = { #for error purposes, perks gotta be given like this
+			learn_language = language_bretic
+			learn_language = language_ayleidoon
+			add_conjuration_perk_effect = { LEVEL = 1 }
+			add_alteration_perk_effect = { LEVEL = 2 }
+		}
+	}
+	3328.4.26 = { add_spouse = direnni_1001_spouse }
+	3528.1.1 = { death = yes }
+}
+direnni_1001_spouse = {
+	name = "Anirne"
+	religion = mainland_auriel
+	culture = balfiera
+	female = yes
+	trait = lifespan_3
+	trait = education_diplomacy_3
+	trait = zealous
+	trait = content
+	trait = forgiving
+	trait = sign_shadow
+	
+	3302.5.8 = { birth = yes }
+	3527.1.1 = { death = yes }
+}
+
+direnni_1002 = {
+	name = "Atraena"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	trait = arcana_good_3
+	
+	father = direnni_1000
+	mother = bondolesel_18_sister
+	
+	3313.1.1 = { birth = yes }
+	3350.1.1 = { add_matrilineal_spouse = direnni_1000b2 
+		effect = {
+			learn_language = language_bretic
+			learn_language = language_ayleidoon
+			add_conjuration_perk_effect = { LEVEL = 4 }
+		}
+	}
+	3513.1.1 = { death = yes }
+}
+
+direnni_1002b = {
+	name = "Fasundil"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	
+	father = direnni_1000b2
+	mother = direnni_1002
+	
+	3359.1.1 = { birth = yes }
+	3550.1.1 = { death = yes }
+}
+
+direnni_1003 = {
+	name = "Mirie"
+	dynasty = dyn_direnni
+	religion = mainland_auriel
+	culture = balfiera
+	trait = lifespan_3
+	female = yes
+	
+	trait = education_diplomacy_2
+	trait = generous
+	trait = shy
+	trait = cynical
+	trait = sign_lady
+
+	father = direnni_1001
+	mother = direnni_1001_spouse
+	
+	3330.9.10 = { birth = yes }
+	3350.1.1 = {
+		effect = {
+			learn_language = language_bretic
+		}
+	}
+	3559.1.1 = { death = yes }
+}
+
+#House Breto-Direnni
+
+direnni_breto_1003 = {
+	name = "Ferordomas"
+	dna = ferordomas_dna_entry
+	dynasty_house = direnni_breto
+	religion = mainland_auriel
+	culture = balfiera
+	trait = bastard_founder
+
+	father = direnni_1001
+	mother = beanique_999
+
+	sexuality = bisexual
+	trait = brave
+	trait = calm
+	trait = just
+	trait = education_martial_3
+	trait = physique_good_1
+	trait = scarred
+	trait = lifespan_2
+	trait = sign_apprentice
+	disallow_random_traits = yes
+
+	3333.7.11 = { birth = yes }
+	3350.1.1 = { 
+		give_nickname = nick_the_manmer
+		effect = {
+			learn_language = language_bretic
+		}
+	}
+	3362.3.3 = { add_spouse = direnni_breto_1003_wife }
+	3513.1.1 = { death = yes }
+}
+direnni_breto_1003_wife = {
+	female = yes
+	name = "Anganirne"
+	religion = mainland_auriel
+	culture = balfiera
+
+	trait = education_stewardship_1
+	trait = honest
+	trait = temperate
+	trait = generous
+	trait = giant
+	trait = lifespan_3
+	trait = sign_tower
+
+	3341.10.4 = { birth = yes }
+	3581.1.1 = { death = yes }
+}
+
+#House Direnni-Tyrigel
+
+direnni_tyrigel_1000 = {
+	name = "Rimintil"
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	
+	father = direnni_101b2b
+
+	3090.1.1 = { birth = yes }
+	3205.6.18 = { death = yes }
+}
+
+direnni_tyrigel_1000b = {
+	name = "Farwen"
+	dynasty_house = direnni_tyrigel
+	female = yes
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	
+	father = direnni_101b2b
+
+	2990.1.1 = { birth = yes }
+	3028.1.2 = { death = { death_reason = death_childbirth } }
+}
+
+direnni_tyrigel_1001 = {
+	name = "Minwerdil"
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	female = yes
+	
+	father = direnni_tyrigel_1000
+
+	3130.1.1 = { birth = yes }
+	3160.1.1 = { add_matrilineal_spouse = grevil_999b }
+	3355.5.10 = { death = yes }
+}
+
+direnni_tyrigel_1001b = {
+	name = "Adreana" #ESO
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = sign_ritual
+	female = yes
+	
+	father = direnni_tyrigel_1000
+
+	3145.1.4 = { birth = yes }
+	3375.1.1 = { death = yes }
+}
+
+direnni_tyrigel_1002 = {
+	name = "Duperil"
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = sign_lord
+	trait = education_stewardship_3
+	trait = temperate
+	trait = diligent
+	trait = trusting
+	trait = shrewd
+	
+	mother = direnni_tyrigel_1001
+	father = grevil_999b
+
+	3195.3.24 = { birth = yes }
+	3250.1.1 = { add_spouse = adalil_1002 }
+	3368.7.6 = { death = yes }
+}
+
+direnni_tyrigel_1002b = {
+	name = "Ruma"
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = sign_apprentice
+	female = yes
+	
+	mother = direnni_tyrigel_1001
+	father = grevil_999b
+
+	3196.7.19 = { birth = yes }
+	3368.1.1 = { death = yes }
+}
+
+direnni_tyrigel_1003 = {
+	name = "Tauryon"
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = sign_warrior
+	trait = education_diplomacy_3
+	trait = honest
+	trait = gluttonous
+	trait = brave
+	
+	father = direnni_tyrigel_1002
+	mother = adalil_1002
+
+	3280.8.27 = { birth = yes }
+	3442.10.11 = { death = { death_reason = death_poison killer = ukmiar_1000 } }	#Poisoned by Optimate Valnurion in an attempt to expand his domain without opposition
+}
+
+direnni_tyrigel_1004 = {
+	name = "Arunen"
+	dynasty_house = direnni_tyrigel
+	religion = auriel
+	culture = alinor
+	trait = lifespan_3
+	trait = sign_steed
+	trait = education_learning_1
+	trait = stubborn
+	trait = impatient
+	trait = brave
+	
+	father = direnni_tyrigel_1002
+	mother = adalil_1002
+
+	3310.6.2 = { birth = yes }
+	3442.10.11 = { death = { death_reason = death_poison killer = ukmiar_1000 } }	#Poisoned by Optimate Valnurion in an attempt to expand his domain without opposition
+}
+
+##Ravenn Dynasty (730001)
+
+#House Ravenn
+
+
+ravenn_998 = { 
+	name = "Arfaire"
+	dynasty = 730001
+	religion = mainland_auriel 
+	culture = balfiera
+	female = yes
+	
+	trait = lifespan_3
+	trait = arcana_good_1
+	trait = lifestyle_mystic
+	trait = adventurer
+	trait = just #fair lady
+	trait = vengeful #but an eye for an eye
+	trait = gregarious #she knew how to make friends, you would have to as a elf stranded in the Rivenspire mountains
+	trait = education_learning_2 #read books
+	
+	3119.1.1 = { birth = yes }
+	3251.1.1 = {
+		# employer = EK TODO: extend back Branquette lineage and make that ruler give her Ravenwatch
+	}
+	# 3205.1.1 = { set_relation_friend = character:moile_992 } #granted her Ravenwatch
+	3270.1.1 = { death = { death_reason = death_wounded_3 } }
+}
+ravenn_999 = { 
+	name = "Absolon"
+	dynasty = 730001
+	religion = breton_cult
+	culture = balfiera
+	# father =
+	mother = ravenn_998
+	
+	trait = lifespan_3
+	trait = intellect_good_1
+	trait = lifestyle_blademaster
+	trait = adventurer
+	trait = zealous #suffer not the impure
+	trait = vengeful #he'll get back at his brother, and the castellany while we're at it
+	trait = arbitrary #went away pretty forcefully regardless of the circumstances under which his brother got turned
+	trait = education_martial_3 #good strategist
+	
+	3219.1.1 = { birth = yes }
+	3300.1.1 = {
+		trait = holy_warrior
+		give_nickname = nick_the_justiciar
+		add_pressed_claim = title:c_ravenwatch
+		set_relation_nemesis = {
+			target = character:ravenn_1000
+			reason = nemesis_historical #He thinks Verandis responsible for their mother's demise
+		}
+		effect = {
+			add_prestige_level = 2
+			learn_language = language_bretic
+		}
+	}
+	3360.1.1 = { employer = rielle_1000 }
+	3365.1.1 = { effect = { if = { limit = { has_dlc_feature = royal_court } create_inspiration = adventure_inspiration } } }
+	3369.1.1 = { move_to_pool = yes }
+	3504.1.1 = { death = { death_reason = death_old_age } }
+}
+ravenn_1000 = { 
+	name = "Verandis"
+	dynasty = 730001
+	religion = breton_cult
+	culture = balfiera
+	# father =
+	mother = ravenn_998
+	
+	trait = lifespan_3
+	trait = content
+	trait = temperate #mastered his bloodhunger
+	trait = gregarious #created a House of Vampires
+	trait = just #only act when asked, refused to turn Baroness Montclair to cure her against her will
+	trait = education_diplomacy_4 #is a vampire but doesn't get killed on sight
+	
+	3217.1.1 = { birth = yes }
+	3300.1.1 = { 
+		effect = {
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 40
+		}
+	}
+	3300.1.1 = {
+		effect = {
+			add_prestige_level = 1
+		}
+	}
+	3504.1.1 = { death = yes }
+}
+ravenn_1001 = {
+	name = "Adusa_daro"
+	religion = baandari_code
+	culture = baandari
+	female = yes
+	
+	trait = education_intrigue_4
+	trait = honest
+	trait = compassionate
+	trait = arbitrary
+	trait = irritable
+	trait = lifestyle_blademaster
+	trait = furstock_tojay_raht
+	
+	3307.1.1 = { birth = yes }
+	3336.1.1 = { add_trait = wounded_3 } #is dying after a failed heist
+	3336.1.7 = { #Turned by Verandis on her deathbed, he saved her life so she is grateful
+		remove_trait = wounded_3
+		effect = { 
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 29 
+		}
+		set_relation_friend = { target = character:ravenn_1000 reason = friend_generic_history }
+		employer = ravenn_1000
+	}
+	3360.1.1 = { 
+		effect = {
+			character:ravenn_1001 = {
+				random_secret = { # Verandis should know about them being a vamp
+					limit = {
+						secret_type = secret_vampire
+						NOT = { is_known_by = character:ravenn_1000 }
+					}
+					reveal_to = character:ravenn_1000
+				}
+			}	
+		}	
+	}
+	3504.1.1 = { death = yes }
+}
+ravenn_1002 = {
+	name = "Fennorian"
+	religion = breton_cult
+	culture = balfiera
+	
+	trait = lifespan_3
+	trait = temperate
+	trait = honest
+	trait = patient
+	trait = education_learning_3
+	trait = lifestyle_physician
+	
+	3268.1.1 = { birth = yes }
+	3310.1.1 = {
+		effect = {
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 42
+		}
+		set_relation_friend = { target = character:ravenn_1000 reason = friend_generic_history }
+		employer = ravenn_1000
+	}
+	3360.1.1 = { 
+		effect = {
+			character:ravenn_1002 = {
+				random_secret = { # Verandis should know about them being a vamp
+					limit = {
+						secret_type = secret_vampire
+						NOT = { is_known_by = character:ravenn_1000 }
+					}
+					reveal_to = character:ravenn_1000
+				}
+			}	
+		}	
+	}
+	3504.1.1 = { death = yes }
+}
+ravenn_1003 = {
+	name = "Gwendis"
+	religion = breton_cult
+	culture = cyrobosmer
+	female = yes
+	
+	trait = lifespan_3
+	trait = wrathful #quick to anger 
+	trait = deceitful #lies when caught spying
+	trait = impatient #wants to drink more blood than she can handle to get stronger faster
+	trait = education_martial_2
+	
+	3290.1.1 = { birth = yes }
+	3310.1.1 = {
+		effect = {
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 20
+		}
+		set_relation_friend = { target = character:ravenn_1000 reason = friend_generic_history }
+		employer = ravenn_1000
+	}
+	3360.1.1 = { 
+		effect = {
+			character:ravenn_1003 = {
+				random_secret = { # Verandis should know about them being a vamp
+					limit = {
+						secret_type = secret_vampire
+						NOT = { is_known_by = character:ravenn_1000 }
+					}
+					reveal_to = character:ravenn_1000
+				}
+			}	
+		}	
+	}
+	3504.1.1 = { death = yes }
+}
+ravenn_1004 = {
+	name = "Kallin"
+	religion = breton_cult
+	culture = armun_an
+	
+	trait = lifespan_3
+	trait = content #is okay with being cattle
+	trait = lazy #all his needs are taken care of so he's cool
+	trait = gluttonous #drawing blood is exhausting, better beef up
+	trait = education_martial_1
+	
+	3280.1.1 = { birth = yes }
+	3305.1.1 = { #recruited as cattle around that time
+		# set_relation_friend = { target = character:ravenn_1000 reason = friend_generic_history }
+		employer = ravenn_1000
+	}
+	3360.1.1 = { employer = ravenn_1000 }
+	3504.1.1 = { death = yes }
+}
+ravenn_1005 = {
+	name = "Melina" #Cassel
+	dynasty = dynn_Cassel
+	religion = breton_cult
+	culture = northmen
+	female = yes
+	
+	trait = temperate
+	trait = stubborn
+	trait = impatient
+	trait = education_diplomacy_2
+	
+	3330.1.1 = { birth = yes }
+	3356.1.1 = { 
+		effect = { 
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 26 
+		}
+		# set_relation_friend = { target = character:ravenn_1000 reason = friend_generic_history }
+		set_relation_lover = { target = character:ravenn_1002 reason = lover_history } #he likes her, or so she says
+		employer = ravenn_1000
+	}
+	3360.1.1 = { 
+		effect = {
+			character:ravenn_1005 = {
+				random_secret = { # Verandis should know about them being a vamp
+					limit = {
+						secret_type = secret_vampire
+						NOT = { is_known_by = character:ravenn_1000 }
+					}
+					reveal_to = character:ravenn_1000
+				}
+			}	
+		}	
+	}
+	3504.1.1 = { death = yes }
+}
+ravenn_1006 = {
+	name = "Kathad"
+	religion = breton_cult
+	culture = iliac
+	
+	trait = temperate
+	trait = trusting
+	trait = compassionate
+	trait = education_martial_3
+	
+	3330.1.1 = { birth = yes }
+	3356.1.1 = { 
+		effect = { 
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 26
+		}		
+		set_relation_friend = { target = character:ravenn_1001 reason = friend_generic_history } #Adusa-daro helped with with adjusting
+		set_relation_lover = { target = character:lothid_101 reason = lover_history }
+		# employer = lothid_100 #EK TODO: add the Lothid Clan
+	}
+	# 3360.1.1 = { employer = ravenn_1000 }
+	3504.1.1 = { death = yes }
+}
+ravenn_1007 = {
+	name = "Heloise" #Menoit #EK TODO: add the Hinault family as courtiers in a county south of Shornhelm
+	religion = breton_cult
+	culture = bjoule
+	
+	trait = arrogant
+	trait = brave
+	trait = compassionate
+	trait = education_martial_1
+	trait = lifestyle_blademaster
+	trait = lifestyle_physician
+	
+	3470.1.1 = { birth = yes }
+	3501.1.1 = { 
+		effect = { 
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes 
+			set_immortal_age = 31
+		}
+		set_relation_friend = { target =  character:ravenn_1000 reason = friend_generic_history } #turned because of bloodfiend
+		set_relation_lover = { target = character:ravenn_1002 reason = lover_history }
+		employer = ravenn_1000 #EK TODO: add the Lothid Clan
+	}
+	3501.1.1 = { 
+		effect = {
+			character:ravenn_1007 = {
+				random_secret = { # Verandis should know about them being a vamp
+					limit = {
+						secret_type = secret_vampire
+						NOT = { is_known_by = character:ravenn_1000 }
+					}
+					reveal_to = character:ravenn_1000
+				}
+			}	
+		}	
+	}
+	3590.1.1 = { death = yes }
+}
+ravenn_1008 = {
+	name = "Murzaga" #gra-Ghorn
+	religion = code_of_malacath
+	culture = mountain_orc
+	female = yes
+	
+	trait = temperate
+	trait = patient
+	trait = lazy
+	trait = education_learning_2
+
+	trait = drunkard
+	
+	3330.1.1 = { birth = yes }
+	3356.1.1 = { 
+		effect = { 
+			add_character_flag = already_immortal_age_flag
+			give_vampire_secret_or_trait_effect = yes
+			set_immortal_age = 26
+		}
+		# set_relation_friend = { target = character:ravenn_1000 reason = friend_generic_history }
+		employer = ravenn_1000
+	}
+	3360.1.1 = { 
+		effect = {
+			character:ravenn_1008 = {
+				random_secret = { # Verandis should know about them being a vamp
+					limit = {
+						secret_type = secret_vampire
+						NOT = { is_known_by = character:ravenn_1000 }
+					}
+					reveal_to = character:ravenn_1000
+				}
+			}	
+		}	
+	}
+	3504.1.1 = { death = yes }
+}
+
+######################
+###Valenwood Altmer###
+######################
+#Hedorme Dynasty, rulers of Rictus Islands
+#History ToDo: can be expanded further back
+hedorme_96 = { #Emigrated from Auridon and successfully installed his kinhold in Rictus
+	name = "Welcano"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme 
+
+	trait = lifespan_3
+	
+	2880.1.1 = { birth = yes }
+	2870.1.1 = { add_spouse = hedorme_96a }
+	3094.1.1 = { death = yes }
+}
+hedorme_96a = {
+	name = "Fiola" 
+	religion = auriel
+	culture = altmeribosmer
+	female = yes
+	
+	trait = lifespan_3
+
+	2897.1.1 = { birth = yes }
+	3101.1.1 = { death = yes }
+}
+hedorme_97 = {
+	name = "Namilion"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme
+
+	father = hedorme_96
+	mother = hedorme_96a
+
+	trait = lifespan_3
+	trait = impure
+
+	2989.1.1 = { birth = yes }
+	3070.1.1 = { add_spouse = hedorme_97_wife }
+	3202.1.1 = { death = yes }
+}
+hedorme_97_wife = {
+	name = "Meria" 
+	religion = auriel
+	culture = auridon
+	female = yes
+	
+	trait = lifespan_3
+
+	3006.1.1 = { birth = yes }
+	3265.1.1 = { death = yes }
+}
+hedorme_98 = {
+	name = "Velmalmo" 
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme
+
+	father = hedorme_97
+	mother = hedorme_97_wife
+
+	trait = lifespan_3
+	trait = impure
+
+	3104.1.1 = { birth = yes }
+	3170.1.1 = { add_spouse = hedorme_98_wife }
+	3316.1.1 = { death = yes }
+}
+hedorme_98_wife = {
+	name = "Teynanwe"
+	religion = auriel
+	culture = auridon
+	female = yes
+	
+	trait = lifespan_3
+
+	3122.1.1 = { birth = yes }
+	3337.1.1 = { death = yes }
+}
+hedorme_98b = {
+	name = "Anglorn"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme
+
+	father = hedorme_97
+	mother = hedorme_97_wife
+
+	trait = lifespan_3
+
+	3107.1.1 = { birth = yes }
+	3286.1.1 = { death = { death_reason = death_natural_causes } }
+}
+hedorme_99 = {
+	name = "Anglorn" 
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme
+
+	father = hedorme_98
+	mother = hedorme_98_wife
+	
+	trait = diligent
+	trait = content
+	trait = humble
+	trait = impure
+	trait = lifespan_3
+
+	3201.1.1 = { birth = yes }
+	3270.1.1 = { add_spouse = hedorme_99_wife }
+	3341.6.2 = { death = { death_reason = death_ritually_eaten killer = caerllin_1 } }
+}
+hedorme_99_wife = {
+	name = "Anenya"
+	religion = auriel
+	culture = auridon
+	female = yes
+	
+	trait = craven
+	trait = lifespan_3
+
+	3202.1.1 = { birth = yes }
+	3341.6.2 = { death = { death_reason = death_ritually_eaten killer = caerllin_1 } }
+}
+hedorme_100 = {
+	name = "Anglorn" #Anglorn II of Rictus, lost the throne to the machinations of a local Green Pact Zealot and fled in exile to Alinor
+	religion = auriel
+	culture = alinor
+	dynasty = dyn_hedorme 
+	dna = hedorme_100_dna_entry
+	
+	father = hedorme_99
+	mother = hedorme_99_wife
+	
+	trait = sign_steed
+	trait = greedy
+	trait = ambitious
+	trait = gregarious
+	trait = education_intrigue_4
+	
+	3276.6.27 = { birth = yes }
+	3341.6.2 = { 
+		effect = {
+			add_pressed_claim = title:d_southisles
+			add_pressed_claim = title:c_southisle
+			add_character_flag = has_scripted_appearance 
+		}
+	}
+	3360.1.1 = { employer = aunoroe_99 }
+	3471.1.1 = { death = yes }
+
+	
+	portrait_override = {	# Will override the character's appearance
+		portrait_modifier_overrides={
+			custom_hair=male_hair_byzantine_01
+			custom_cloaks=male_cloaks_secular_ep1_adventurer_01
+		}
+	}
+}
+hedorme_100b = {
+	name = "Bolion"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme
+
+	father = hedorme_99
+	mother = hedorme_99_wife
+	
+	trait = impure
+	trait = sign_lord
+	trait = lazy
+	trait = fickle
+	trait = compassionate
+	trait = education_learning_4
+	trait = education_magic_2
+
+	3283.3.20 = { birth = yes }
+	3341.6.2 = { 
+		effect = {
+			add_pressed_claim = title:d_southisles
+			add_pressed_claim = title:c_southisle
+		}
+	}
+	3360.1.1 = { employer = aunoroe_99 }
+	3370.1.1 = { employer = aunoroe_100 }
+	3450.1.1 = { death = yes }
+}
+
+hedorme_100c = {
+	name = "Benduin"
+	religion = auriel
+	culture = altmeribosmer
+	dynasty = dyn_hedorme 
+
+	father = hedorme_99
+	mother = hedorme_99_wife
+	
+	trait = impure
+	trait = sign_tower
+	trait = zealous
+	trait = lifestyle_hunter
+	trait = brave
+	trait = trusting
+	trait = education_martial_4
+	trait = lifestyle_blademaster
+	#trait = praxis_negative_2   ### praxis traits are only for rulers atm
+	
+	portrait_override = {	# Will override the character's appearance
+		portrait_modifier_overrides={
+			custom_hair=male_hair_mena_04
+			custom_cloaks=male_furs_secular_fp1_nobility_03
+		}
+	}	
+
+	3297.10.29 = { birth = yes }
+	3341.6.2 = { 
+		effect = {
+			add_pressed_claim = title:d_southisles
+			add_pressed_claim = title:c_southisle
+			add_character_flag = has_scripted_appearance
+		}
+	}
+	3360.1.1 = { employer = aunoroe_99 }
+	3370.1.1 = { employer = aunoroe_100 }
+	3372.1.1 = { death = { death_reason = death_battle } } #Dies during civil war
+}
+hedorme_100d = {
+	name = "Berisse"
+	dynasty = dyn_hedorme 
+	religion = auriel
+	culture = auridon
+	female = yes
+	
+	father = hedorme_99
+	mother = hedorme_99_wife
+	
+	disallow_random_traits = yes
+	trait = impure
+	trait = sign_shadow
+	trait = generous
+	trait = content
+	trait = vengeful
+	trait = education_stewardship_3
+
+	3310.5.19 = { birth = yes }
+	3340.1.1 = { 
+		employer = aunoroe_99
+		effect = { set_relation_rival = { reason = rival_historical target = character:caerllin_1 } }
+	}
+	3370.1.1 = { employer = phynaster_100 }
+	3450.1.1 = { death = yes }
+}
+hedorme_100e = {
+	name = "Cariel"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_hedorme 
+	female = yes
+	
+	father = hedorme_99
+	mother = hedorme_99_wife
+	
+	trait = impure
+	trait = sign_lover
+	trait = generous
+	trait = ambitious
+	trait = vengeful
+	trait = education_martial_3
+
+	3320.2.9 = { birth = yes }
+	3340.1.1 = { 
+		employer = aunoroe_99
+		effect = { set_relation_rival = { reason = rival_historical target = character:caerllin_1 } }
+	}
+	#Tries to take back Rictus
+	3368.1.1 = { death = { death_reason = death_ritually_eaten killer = caerllin_1 } }
+}
+
+
+#Rulers of Seaside in Valenwood, Woodhearth
+eldamar_001 = { #Eldamar from  "Heroes of the Sanctuary" book
+	name = "Eldamar" #Lore
+	dynasty = dyn_eldamar
+	religion = auriel
+	culture = auridon
+	trait = lifespan_3
+	trait = patient
+	trait = ambitious
+	trait = brave
+	trait = intellect_good_1
+	trait = shrewd
+	trait = education_intrigue_4
+	2900.1.1 = { birth = yes }
+	3000.1.1 = { add_spouse = eldamar_wife_001 }
+	3120.1.1 = { death = yes }
+}
+eldamar_wife_001 = { #Character from the same book
+	name = "Hirume" #Lore
+	religion = auriel
+	culture = auridon
+	female = yes
+	trait = lifespan_3
+	trait = education_martial_4
+	trait = education_martial_prowess_3
+	trait = brave
+	2940.1.1 = { birth = yes }
+	3160.1.1 = { death = yes }
+}
+eldamar_002 = {
+	name = "Elondore"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_eldamar
+	female = yes
+	father = eldamar_001
+	mother = eldamar_wife_001
+	trait = lifespan_3
+	3080.1.1 = { birth = yes }
+	3160.1.1 = { add_matrilineal_spouse = eldamar_002_husband }
+	3300.1.1 = { death = yes }
+}
+eldamar_002_husband = {
+	name = "Falantar"
+	religion = auriel
+	culture = auridon
+	trait = lifespan_3
+	3090.1.1 = { birth = yes }
+	3288.1.1 = { death = yes }
+}
+eldamar_003 = {
+	name = "Farcaano"
+	religion = auriel
+	culture = auridon
+	dynasty = dyn_eldamar
+	mother = eldamar_002
+	father = eldamar_002_husband
+	trait = lifespan_3
+	trait = sign_tower
+	trait = brave
+	trait = arbitrary
+	trait = callous
+	trait = education_martial_2
+	3200.10.1 = { birth = yes }
+	3350.1.1 = { 
+		effect = { 
+			set_realm_capital = title:c_seaside
+			set_primary_title_to = title:d_vullain
+		} 
+	}
+	3280.1.1 = { add_spouse = eldamar_003_wife }
+	3362.1.1 = { death = { death_reason = death_duel killer = blackroot_1 } }
+}
+eldamar_003_wife = {
+	name = "Cariel"
+	religion = auriel
+	culture = auridon
+	female = yes
+	trait = lifespan_3
+	trait = sign_apprentice
+	3211.7.24 = { birth = yes }
+	3414.1.1 = { death = yes }
+}
+eldamar_004 = {
+	name = "Ahlora"
+	dynasty = dyn_eldamar
+	religion = auriel
+	culture = auridon
+	trait = lifespan_3
+	female = yes
+	father = eldamar_003
+	mother = eldamar_003_wife
+	trait = sign_shadow
+	trait = craven
+	trait = content
+	trait = vengeful
+	trait = education_intrigue_2
+	3278.5.20 = { birth = yes }
+	3400.1.1 = { add_matrilineal_spouse = eldamar_004_spouse }
+	3503.1.1 = { death = yes }
+}
+eldamar_004_spouse = {
+	name = "Arunen"
+	religion = auriel
+	culture = auridon
+
+	trait = lifespan_3
+	trait = sign_lord
+
+	3296.3.1 = { birth = yes }
+	3507.1.1 = { death = yes }
+}
+eldamar_005 = {
+	name = "Quertasse"
+	dynasty = dyn_eldamar
+	religion = auriel
+	culture = auridon
+	trait = lifespan_3
+	female = yes
+	father = eldamar_003
+	mother = eldamar_003_wife
+	trait = sign_mage
+	
+	3284.4.11 = { birth = yes }
+	3537.1.1 = { death = yes }
+}
+eldamar_006 = {
+	name = "Karulae"
+	dynasty = dyn_eldamar
+	religion = auriel
+	culture = auridon
+	trait = lifespan_3
+	father = eldamar_003
+	mother = eldamar_003_wife
+	trait = sign_atronach
+	
+	3294.11.4 = { birth = yes }
+	3523.1.1 = { death = yes }
+}
+eldamar_007 = {
+	name = "Earelcar"
+	dynasty = dyn_eldamar
+	religion = auriel
+	culture = auridon
+	trait = lifespan_3
+	father = eldamar_004_spouse
+	mother = eldamar_004
+
+	trait = sign_lord
+	
+	3402.3.14 = { birth = yes }
+	3523.1.1 = { death = yes }
+}
+
+#Vampire who attacked goldfolly orcs
+bloodmist_altmer = {
+	name = "Lenendore" #Lore
+	religion = molag_cult
+	culture = auridon
+	trait = lifespan_3
+	trait = sign_lord
+	3105.3.21 = { birth = yes }
+	3200.1.1 = { 
+		trait = vampire_character
+		effect = {
+			set_immortal_age = 30
+			substitute_lifespan_by_immortality_effect = yes
+		}
+	}
+	3503.1.1 = { death = yes } #Killed by Vestige
+}
+
+#############
+### Other ###
+#############
+virmaril_001 = {
+	name = "Virmaril" #Lore
+	religion = idealmasters
+	culture = auridon
+	trait = greedy
+	trait = ambitious
+	trait = vengeful
+	trait = necromancer
+	trait = lich_character #Turned into lich after killing nedic kings
+	720.1.1 = { birth = yes }
+	#Sealed away
+	813.1.1 = { death = { death_reason = death_mysterious } }
+}
+
+
+####################
+### Adventurers  ###
+####################
+
+#Altmer in High Rock
+
+##Phoenicia Dynasty (730002)
+
+#House Phoenicia
+phoenicia_100 = {
+	name = "Carmion"
+	dynasty = 730002
+	religion = mainland_auriel 
+	culture = balfiera
+
+	trait = beauty_good_2
+	trait = sign_steed
+	trait = education_diplomacy_3
+	trait = lifestyle_blademaster
+	trait = gregarious
+	trait = honest
+	trait = calm
+	
+	3280.6.18 = { birth = yes }
+	3350.1.1 = { give_nickname = nick_the_elegant }
+	3360.1.1 = { employer = moile_1000 }
+	3365.1.1 = { effect = { if = { limit = { has_dlc_feature = royal_court } create_inspiration = adventure_inspiration } } }
+	3369.1.1 = { move_to_pool = yes }
+	3475.1.1 = { death = yes }
+}
+
+##Strisor Dynasty (730003)
+
+#House Strisor
+strisor_100 = {
+	name = "Arenwe"
+	dynasty = 730003
+	religion = mainland_auriel 
+	culture = balfiera
+	female = yes
+
+	trait = physique_good_2
+	trait = sign_apprentice
+	trait = education_martial_3
+	trait = lifestyle_blademaster
+	trait = organizer
+	trait = brave
+	trait = humble
+	trait = stubborn
+	
+	3280.7.14 = { birth = yes }
+	3350.1.1 = { give_nickname = nick_the_swift }
+	3360.1.1 = { employer = ildene_1000 }
+	3365.1.1 = { effect = { if = { limit = { has_dlc_feature = royal_court } create_inspiration = adventure_inspiration } } }
+	3369.1.1 = { move_to_pool = yes }
+	3475.1.1 = { death = yes }
+}
+
+##Aquila Dynasty (730004)
+
+#House Aquila
+aquila_100 = {
+	name = "Almion"
+	dynasty = 730004
+	religion = mainland_auriel 
+	culture = balfiera
+
+	father = direnni_900b #Line of Raven Direnni through some happenstance
+
+	trait = lifespan_3
+	trait = bastard_founder
+	
+	2974.1.1 = { birth = yes }
+	3275.1.1 = { death = yes }
+}
+aquila_101 = {
+	name = "Camaano"
+	dynasty = 730004
+	religion = mainland_auriel 
+	culture = balfiera
+
+	father = aquila_100
+
+	trait = lifespan_3
+	trait = sign_shadow
+
+	trait = arrogant
+	trait = adventurer
+	
+	3323.5.21 = { birth = yes }
+	3356.1.1 = {
+		effect = { #Descended from Raven Direnni and grand-uncle of the Deleyn Kings
+			add_prestige_level = 3
+		}
+	}
+	3360.1.1 = { employer = croix_1000 }
+	3365.1.1 = { effect = { if = { limit = { has_dlc_feature = royal_court } create_inspiration = adventure_inspiration } } }
+	3369.1.1 = { move_to_pool = yes }
+	3573.1.1 = { death = yes }
+}

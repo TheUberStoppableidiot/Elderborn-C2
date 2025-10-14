@@ -1,0 +1,2831 @@
+e_elsweyr = {
+    3360.1.1 = { change_development_level = 5 }
+    3229.1.1 = { holder = anequina_96 }
+    3246.10.20 = { holder = 0 }
+	3256.1.1 = {
+		holder = mane_001
+		government = hierocracy_government
+	}
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+    3482.1.1 = {  holder = mane_005 }
+    3506.1.1 = { holder = mane_shazah }
+}
+
+##Pellitine
+e_pellitine = {
+    #Unification of Southern Elsweyr after Thrassian plague
+    2260.1.1 = { holder = pellitine_thrass_2 }
+    2295.5.11 = { holder = pellitine_thrass_3 }
+    2319.8.22 = { holder = pellitine_thrass_4 }
+    2361.12.30 = { holder = pellitine_thrass_5 }
+    2385.10.23 = { holder = pellitine_thrass_6 }
+    #Late 1E
+    2419.9.27 = { holder = pellitine_69 }
+    2443.4.24 = { holder = pellitine_70 }
+    2454.9.11 = { holder = pellitine_70b }
+    2473.9.4 = { holder = pellitine_70b1 }
+    2481.7.12 = { holder = pellitine_71 }
+    2499.11.11 = { holder = pellitine_72 }
+    2528.12.1 = { holder = pellitine_73 }
+    2534.7.7 = { holder = pellitine_74 }
+    2589.4.6 = { holder = pellitine_75 }
+    2617.11.3 = { holder = pellitine_76 }
+    2647.7.15 = { holder = pellitine_77 }
+    2662.10.2 = { holder = pellitine_77b }
+    2694.8.30 = { holder = pellitine_78 }
+    2711.11.6 = { holder = pellitine_79 }
+    2739.8.29 = { holder = pellitine_80 }
+    2775.1.19 = { holder = pellitine_81 }
+    2800.1.17 = { holder = pellitine_82 }
+    2825.5.1 = { holder = pellitine_83 }
+    2865.7.28 = { holder = pellitine_84 }
+    2882.1.28 = { holder = pellitine_85 }
+    2913.8.16 = { holder = pellitine_86 }
+    #2E
+    2957.9.5 = { holder = pellitine_87 }
+    3019.1.18 = { holder = pellitine_88 }
+    3040.1.9 = { holder = pellitine_89 }
+    3063.8.1 = { holder = pellitine_89b }
+    3079.9.5 = { holder = pellitine_90 }
+    3119.11.14 = { holder = pellitine_91 }
+    3126.10.5 = { holder = pellitine_92 }
+    3172.8.14 = { holder = pellitine_93 }
+    3203.11.27 = { holder = pellitine_94 }
+    3224.5.9 = { holder = pellitine_95 }
+    3246.10.20 = { holder = 0 }
+}
+
+k_pellitine = {
+    2260.1.1 = { holder = pellitine_thrass_2 } #Only becomes a kingdom with thrassian plague
+    2295.5.11 = { holder = pellitine_thrass_3 }
+    2319.8.22 = { holder = pellitine_thrass_4 }
+    2361.12.30 = { holder = pellitine_thrass_5 }
+    2385.10.23 = { holder = pellitine_thrass_6 }
+    2419.9.27 = { holder = pellitine_69 }
+    2443.4.24 = { holder = pellitine_70 }
+    2454.9.11 = { holder = pellitine_70b }
+    2473.9.4 = { holder = pellitine_70b1 }
+    2481.7.12 = { holder = pellitine_71 }
+    2499.11.11 = { holder = pellitine_72 }
+    2528.12.1 = { holder = pellitine_73 }
+    2534.7.7 = { holder = pellitine_74 }
+    2589.4.6 = { holder = pellitine_75 }
+    2617.11.3 = { holder = pellitine_76 }
+    2647.7.15 = { holder = pellitine_77 }
+    2662.10.2 = { holder = pellitine_77b }
+    2694.8.30 = { holder = pellitine_78 }
+    2711.11.6 = { holder = pellitine_79 }
+    2739.8.29 = { holder = pellitine_80 }
+    2775.1.19 = { holder = pellitine_81 }
+    2800.1.17 = { holder = pellitine_82 }
+    2825.5.1 = { holder = pellitine_83 }
+    2865.7.28 = { holder = pellitine_84 }
+    2882.1.28 = { holder = pellitine_85 }
+    2913.8.16 = { holder = pellitine_86 }
+    2957.9.5 = { holder = pellitine_87 }
+    3019.1.18 = { holder = pellitine_88 }
+    3040.1.9 = { holder = pellitine_89 }
+    3063.8.1 = { holder = pellitine_89b }
+    3079.9.5 = { holder = pellitine_90 }
+    3119.11.14 = { holder = pellitine_91 }
+    3126.10.5 = { holder = pellitine_92 }
+    3172.8.14 = { holder = pellitine_93 }
+    3203.11.27 = { holder = pellitine_94 }
+    3224.5.9 = { holder = pellitine_95 }
+    3246.10.20 = { holder = 0 }
+}
+##Senchal
+k_senchal = {
+    #Was a kingdom before plague
+    2201.6.23 = { holder = marriit_1 }
+    2231.12.19 = { holder = marriit_2 }
+    2243.3.18 = { holder = mariit_3 }
+    2292.7.18 = { holder =  0 }
+    2910.1.21 = { holder = sihnai_1 } #Empire gives Kingdom of Senchal to Dro'zel the Mad
+    2930.8.7 = { holder = 0 } #Dro'zel dies, Potentate returns Pellitinian status quo
+}
+
+d_senchal = {
+    2201.6.23 = { holder = marriit_1 }
+    2231.12.19 = { holder = marriit_2 }
+    2243.3.18 = { holder = mariit_3 }
+    2292.7.18 = { holder = pellitine_thrass_3 }
+    2319.8.22 = { holder = pellitine_thrass_4 }
+    2361.12.30 = { holder = pellitine_thrass_5 }
+    2385.10.23 = { holder = pellitine_thrass_6 }
+    2419.9.27 = { holder = pellitine_69 }
+    2443.4.24 = { holder = pellitine_70 }
+    2454.9.11 = { holder = pellitine_70b }
+    2473.9.4 = { holder = pellitine_70b1 }
+    2481.7.12 = { holder = pellitine_71 }
+    2499.11.11 = { holder = pellitine_72 }
+    2528.12.1 = { holder = pellitine_73 }
+    2534.7.7 = { holder = pellitine_74 }
+    2589.4.6 = { holder = pellitine_75 }
+    2617.11.3 = { holder = pellitine_76 }
+    2647.7.15 = { holder = pellitine_77 }
+    2662.10.2 = { holder = pellitine_77b }
+    2694.8.30 = { holder = pellitine_78 }
+    2711.11.6 = { holder = pellitine_79 }
+    2739.8.29 = { holder = pellitine_80 }
+    2775.1.19 = { holder = pellitine_81 }
+    2800.1.17 = { holder = pellitine_82 }
+    2825.5.1 = { holder = pellitine_83 }
+    2865.7.28 = { holder = pellitine_84 }
+    2882.1.28 = { holder = pellitine_85 }
+    2910.1.21 = { holder = sihnai_1 }
+    2930.8.7 = { holder = pellitine_86 }
+    2957.9.5 = { holder = pellitine_87 }
+    3019.1.18 = { holder = pellitine_88 }
+    3040.1.9 = { holder = pellitine_89 }
+    3063.8.1 = { holder = pellitine_89b }
+    3079.9.5 = { holder = pellitine_90 }
+    3119.11.14 = { holder = pellitine_91 }
+    3126.10.5 = { holder = pellitine_92 }
+    3172.8.14 = { holder = pellitine_93 }
+    3203.11.27 = { holder = pellitine_94 }
+    3224.5.9 = { holder = pellitine_95 }
+    3246.10.20 = { holder = 0 }
+    3259.1.10 = { #Granted to branch of old Pellitinian royal family
+        holder = pellitine_96
+        liege = e_elsweyr
+    }
+    3271.12.4 = { holder = pellitine_97 }
+    3297.1.26 = { holder = pellitine_98 }
+    3333.7.19 = { holder = pellitine_99 }
+    3347.11.20 = { holder = pellitine_100 }
+    3369.5.6 = { holder = pellitine_101 }
+    3400.11.7 = { holder = pellitine_102 }
+    3406.1.1 = { liege = 0 } #Senchal declares independence
+    3416.1.7 = { holder = pellitine_103 }
+    3438.1.1 = { holder = pellitine_104 }
+    3455.1.1 = { holder = pellitine_105 }
+    3457.1.1 = { holder = sihnai_104 } #Conquered by cousins of current rulers
+    3463.1.1 = { holder = sihnai_105 }
+    3464.1.1 = { #Zatani restored by Mane
+        holder = pellitine_105
+        liege = e_elsweyr 
+    }
+    3486.1.1 = { holder = 0 }
+    3508.1.1 = { #Conquered by Khamira
+        holder = anequina_106
+        liege = e_elsweyr 
+    }
+    3555.1.1 = { holder = anequina_107b } #Inherited by second son
+}
+c_senchal = {
+    3360.1.1 = { change_development_level = 14 }
+    2201.6.23 = { holder = marriit_1 }
+    2231.12.19 = { holder = marriit_2 }
+    2243.3.18 = { holder = mariit_3 }
+    2292.7.18 = { holder = pellitine_thrass_3 }
+    2319.8.22 = { holder = pellitine_thrass_4 }
+    2361.12.30 = { holder = pellitine_thrass_5 }
+    2385.10.23 = { holder = pellitine_thrass_6 }
+    2419.9.27 = { holder = pellitine_69 }
+    2443.4.24 = { holder = pellitine_70 }
+    2454.9.11 = { holder = pellitine_70b }
+    2473.9.4 = { holder = pellitine_70b1 }
+    2481.7.12 = { holder = pellitine_71 }
+    2499.11.11 = { holder = pellitine_72 }
+    2528.12.1 = { holder = pellitine_73 }
+    2534.7.7 = { holder = pellitine_74 }
+    2589.4.6 = { holder = pellitine_75 }
+    2617.11.3 = { holder = pellitine_76 }
+    2647.7.15 = { holder = pellitine_77 }
+    2662.10.2 = { holder = pellitine_77b }
+    2694.8.30 = { holder = pellitine_78 }
+    2711.11.6 = { holder = pellitine_79 }
+    2739.8.29 = { holder = pellitine_80 }
+    2775.1.19 = { holder = pellitine_81 }
+    2800.1.17 = { holder = pellitine_82 }
+    2825.5.1 = { holder = pellitine_83 }
+    2865.7.28 = { holder = pellitine_84 }
+    2882.1.28 = { holder = pellitine_85 }
+    2910.1.21 = { holder = sihnai_1 }
+	2930.8.7 = { holder = pellitine_86 }
+    2957.9.5 = { holder = pellitine_87 }
+    3019.1.18 = { holder = pellitine_88 }
+    3040.1.9 = { holder = pellitine_89 }
+    3063.8.1 = { holder = pellitine_89b }
+    3079.9.5 = { holder = pellitine_90 }
+    3119.11.14 = { holder = pellitine_91 }
+    3126.10.5 = { holder = pellitine_92 }
+    3172.8.14 = { holder = pellitine_93 }
+    3203.11.27 = { holder = pellitine_94 }
+    3224.5.9 = { holder = pellitine_95 }
+    3246.10.20 = { holder = pellitine_96 }
+    3271.12.4 = { holder = pellitine_97 }
+    3297.1.26 = { holder = pellitine_98 }
+    3333.7.19 = { holder = pellitine_99 }
+    3347.11.20 = { holder = pellitine_100 }
+    3369.5.6 = { holder = pellitine_101 }
+    3400.11.7 = { holder = pellitine_102 }
+    3416.1.7 = { holder = pellitine_103 }
+    3438.1.1 = { holder = pellitine_104 }
+    3455.1.1 = { holder = pellitine_105 }
+    3457.1.1 = { holder = sihnai_104 }
+    3463.1.1 = { holder = sihnai_105 }
+    3464.1.1 = { holder = pellitine_105 }
+	3497.1.1 = { holder = renmus_1000 } #Sent by Varen to Senchal
+    3508.1.1 = { #Conquered by Khamira
+        holder = anequina_106
+        liege = e_elsweyr 
+    }
+    3555.1.1 = { holder = anequina_107b } #Inherited by second son
+}
+
+c_potentate_retreat = {
+    3350.1.1 = { #Held by Akaviri ruler
+        holder = zhenas_100
+        liege = d_senchal
+    }
+    3405.1.1 = { liege = 0 }
+    #His Khajiiti senechals inherit it after he dies
+    3440.10.12 = { 
+        holder = zhenasf_005
+        liege = d_shurdan #Swears allegiance to his brother-in-law
+    }
+}
+
+c_tideholm = {
+    3360.1.1 = { change_development_level = 3 }
+    3350.1.1 = { holder = tideholm_001 }
+    3411.1.1 = { holder = southguard_101 }
+    3415.1.19 = { 
+        holder = southguard_102
+        government = pirate_government
+    }
+    3449.3.8 = { holder = southguard_103 }
+    3482.2.14 = { holder = southguard_104 } #Maybe taken by pirates by this point?
+}
+
+c_south_guard = {
+    3360.1.1 = { change_development_level = 8 }
+    3270.6.7 = { 
+        holder = southguard_98
+        liege = d_senchal 
+    }
+    3320.8.9 = { holder = southguard_99 }
+    3355.7.8 = { 
+        holder = southguard_100
+        government = pirate_government #Pirating for Mane and Senchal 
+    }
+    3395.1.18 = { holder = southguard_101 }
+    3415.1.19 = { holder = southguard_102 }
+    3449.3.8 = { holder = southguard_103 }
+    3482.2.14 = { holder = southguard_104 }
+}
+
+c_zazaradi_harbour = {
+    3270.6.7 = { holder = southguard_98 }
+    3320.8.9 = { holder = southguard_99 }
+    3355.7.8 = { 
+        holder = southguard_100b
+        liege = d_senchal 
+    }
+    3420.9.15 = { holder = zazaradi_001 }
+}
+
+c_nrajiik = {
+    3360.1.1 = { change_development_level = 7 }
+    3203.11.27 = { holder = pellitine_94 }
+    3224.5.9 = { holder = pellitine_95 }
+    3246.10.20 = { holder = pellitine_96 }
+    3271.12.4 = { holder = pellitine_97 }
+    3297.1.26 = { holder = pellitine_98 }
+    3333.7.19 = { holder = pellitine_99 }
+	3347.11.20 = { holder = pellitine_100 }
+    3369.5.6 = { holder = pellitine_101 }
+    3400.11.7 = { holder = pellitine_102 }
+    3416.1.7 = { holder = pellitine_103 }
+    3438.1.1 = { holder = pellitine_104 }
+    3455.1.1 = { holder = pellitine_105 }
+    3496.1.1 = { holder = renmus_1000 }
+}
+
+c_mjraan_bo = {
+    3283.1.1 = {
+        holder = nahoni_98
+        liege = d_senchal 
+    }
+    3311.1.1 = { holder = nahoni_99 }
+    3348.1.1 = { holder = nahoni_100 }
+    3379.1.1 = { holder = nahoni_101 }
+}
+
+c_riatahrashi = {
+    3269.1.1 = { holder = raivandi_98 }
+    3318.1.1 = { 
+        holder = raivandi_99
+        liege = d_shurdan 
+    }
+    3351.1.1 = { holder = raivandi_100 }
+    3382.1.1 = { holder = raivandi_101 }
+    3407.1.1 = { holder = raivandi_102 }
+    3442.1.1 = { holder = raivandi_103 }
+    3487.1.1 = { #Eso bandit
+        holder = riatahrashi_eso
+        liege = 0 
+    }
+}
+
+#k_khenarthi_roost, never was a kingdom
+
+d_khenarthi_roost = { #Khenarthi roost is still following Many Paths
+    650.1.1 = { holder = maormer_khenarthi_001 }
+    3229.1.1 = { holder = khenarthi_98 }
+    3300.1.1 = { 
+        holder = khenarthi_99
+        liege = e_elsweyr 
+    }
+	#ToDo: once Maormer are a thing, change this up so that a Rifti holds Corinawl, but the Duchy is held by a Maormer (with it impossible to revoke?), with Bhisathra just mayor of Mistral
+    #EK NOTE: Maormers are a thing, decide what religion and culture they should be
+    3346.1.1 = { holder = khenarthi_100 }
+    3363.2.1 = { holder = khenarthi_101 }
+    3402.8.12 = { holder = khenarthi_102 }
+    3425.11.5 = { holder = khenarthi_103 }
+    3451.4.14 = { holder = khenarthi_007 }
+    3483.1.1 = { holder = khenarthi_007b }
+    3488.1.1 = { holder = khenarthi_010 }
+}
+c_khenarthi_roost = {
+	3360.1.1 = { change_development_level = 6 }
+    650.1.1 = { holder = maormer_khenarthi_001 }
+    3280.1.1 = { holder = khenarthi_98 }
+    3314.1.1 = { holder = khenarthi_99 }
+    3346.1.1 = { holder = khenarthi_100 }
+    3363.2.1 = { holder = khenarthi_101 }
+    3402.8.12 = { holder = khenarthi_102 }
+    3425.11.5 = { holder = khenarthi_103 }
+    3451.4.14 = { holder = khenarthi_007 }
+    3483.1.1 = { holder = khenarthi_007b }
+    3488.1.1 = { holder = khenarthi_010 }
+}
+c_corinawl = {
+    3360.1.1 = { change_development_level = 4 }
+    650.1.1 = { holder = maormer_khenarthi_001 }
+    3280.1.1 = { holder = khenarthi_98 }
+    3314.1.1 = { 
+        holder = corinawl_99
+        liege = d_khenarthi_roost 
+    }
+    3336.1.1 = { holder = corinawl_100 }
+    3361.1.1 = { holder = khenarthi_100 }
+    3363.2.1 = { holder = khenarthi_101b }
+    3439.8.15 = { holder = corinawl_005 }
+    3445.1.1 = { holder = corinawl_006 }
+}
+c_dragonhold = {
+    -591.1.1 = { holder = new_moon_ancient_001 }
+    3360.1.1 = { change_development_level = 1 }
+    3350.1.1 = { holder = zhenas_100 }
+    3438.4.1 = { #Pirates take it
+        holder = dragonhold_001
+        government = pirate_government 
+    }
+}
+
+#d_eshita
+
+c_eshita = {
+    2882.1.28 = { holder = pellitine_85 }
+	2913.8.16 = { holder = pellitine_86 }
+    2957.9.5 = { holder = pellitine_87 }
+    3019.1.18 = { holder = pellitine_88 }
+    3040.1.9 = { holder = pellitine_89 }
+    3063.8.1 = { holder = pellitine_89b }
+    3079.9.5 = { holder = pellitine_90 }
+    3119.11.14 = { holder = pellitine_91 }
+    3126.10.5 = { holder = pellitine_92 }
+    3172.8.14 = { holder = pellitine_93 }
+    3203.11.27 = { holder = pellitine_94 }
+    3224.5.9 = { holder = pellitine_95 }
+    3246.10.20 = { holder = pellitine_96 }
+    #Mane weakens Senchal and rewards his supporters
+    3257.1.1 = { holder = zavakkar_96 }
+    3285.6.23 = { holder = zavakkar_97 }
+    3304.9.15 = { holder = zavakkar_98 }
+    3334.1.12 = { holder = zavakkar_99 }
+    3355.11.23 = { holder = zavakkar_100 }
+    3397.1.1 = { holder = zavakkar_101 }
+    3417.1.1 = { holder = zavakkar_102 }
+    3439.1.1 = { holder = zavakkar_103 }
+}
+
+c_fur_forge_cove = {
+    3360.1.1 = { change_development_level = 6 }
+    3333.1.1 = { 
+        holder = pellitine_99b
+        liege = d_senchal 
+    }
+	3365.1.1 = { holder = eshita_100 }
+    3368.1.1 = { holder = pellitine_100 }
+    3369.5.6 = { holder = pellitine_101 }
+    3407.1.1 = { 
+        holder = barukar_100
+        liege = e_elsweyr 
+    }
+    3445.9.24 = { holder = barukar_101 }
+    3477.6.19 = { holder = barukar_102 }
+}
+
+c_helkune = {
+    3360.1.1 = { change_development_level = 6 }
+    3280.1.1 = { 
+        holder = zamanni_98 
+        liege = d_senchal
+    }
+    3334.1.1 = { holder = zamanni_99 }
+    3352.1.1 = { holder = zamanni_100 }
+    3386.1.1 = { holder = zamanni_101 }
+    3402.1.1 = { holder = zamanni_102 }
+    3408.1.1 = { liege = e_elsweyr } #Prefer Mane to independent Senchal
+    3424.1.1 = { holder = zamanni_103 }
+    3452.1.1 = { holder = zamanni_104 }
+}
+
+d_khenarthi_arch = {
+    #Granted more power by Mane
+    3257.1.1 = { 
+        holder = zavakkar_96
+        liege = e_elsweyr 
+    } 
+    3285.6.23 = { holder = zavakkar_97 }
+    3304.9.15 = { holder = zavakkar_98 }
+    3334.1.12 = { holder = zavakkar_99 }
+    3355.11.23 = { holder = zavakkar_100 }
+    3397.1.1 = { holder = zavakkar_101 }
+    3417.1.1 = { holder = zavakkar_102 }
+    3439.1.1 = { holder = zavakkar_103 }
+}
+
+c_khenarthi_arch = {
+    #Minor, but rich nobles
+    3218.1.1 = { holder = zavakkar_95 }
+    #Support Mane and get rewarded for that
+    3241.1.1 = { holder = zavakkar_96 }
+    3285.6.23 = { holder = zavakkar_97 }
+    3304.9.15 = { holder = zavakkar_98 }
+    3334.1.12 = { holder = zavakkar_99 }
+    3355.11.23 = { holder = zavakkar_100 }
+}
+
+c_anard = {
+    3355.1.1 = { 
+        holder = anard_001
+        liege = d_khenarthi_arch 
+    }
+    3379.1.1 = { holder = anard_001 }
+    3382.1.1 = { holder = anard_002 }
+    3411.1.1 = { holder = anard_003 }
+    3439.1.1 = { holder = anard_004 }
+}
+
+c_highmane = {
+    3332.1.1 = { holder = highmane_001 }
+    3359.1.1 = { liege = d_khenarthi_arch }
+    3365.1.1 = { holder = highmane_002 }
+    3397.1.1 = { holder = highmane_003 }
+    3420.1.1 = { holder = highmane_004 }
+}
+
+d_shurdan = {
+    2900.1.1 = { holder = sihnai_1 }
+    2930.8.7 = { holder = sihnai_2 }
+    3228.1.1 = { holder = sihnai_96 }
+    3253.1.1 = { holder = sihnai_97 }
+    3279.1.1 = { holder = sihnai_98 }
+	3289.1.1 = {
+        holder = sihnai_99
+        liege = e_elsweyr
+    }
+    3341.1.1 = { holder = sihnai_100 }
+    3364.1.1 = { holder = sihnai_100b } #Deposes his brother
+    3406.1.1 = { liege = 0 } #Declare independence from Mane
+    3408.1.1 = { holder = sihnai_102 }
+    3417.1.1 = { holder = sihnai_103 }
+    3428.1.1 = { holder = sihnai_104 }
+    3463.1.1 = { holder = sihnai_105 }
+    3464.1.1 = { liege = e_elsweyr } #Submit to Mane when he takes Senchal
+    3488.1.1 = { holder = 0 }
+}
+
+c_purring_rock = {
+    2900.1.1 = { holder = sihnai_1 }
+    2930.8.7 = { holder = sihnai_2 }
+    3228.1.1 = { holder = sihnai_96 }
+    3253.1.1 = { holder = sihnai_97 }
+    3279.1.1 = { holder = sihnai_98 }
+    3279.1.1 = { holder = sihnai_98 }
+	3289.1.1 = { holder = sihnai_99 }
+    3341.1.1 = { holder = sihnai_100 }
+    3364.1.1 = { holder = sihnai_100b } #Deposes his brother
+    3408.1.1 = { holder = sihnai_102 }
+    3417.1.1 = { holder = sihnai_103 }
+    3428.1.1 = { holder = sihnai_104 }
+    3463.1.1 = { holder = sihnai_105 }  
+}
+
+c_moonlit_cove = {
+    3299.1.1 = { 
+        holder = rairak_98
+        liege = d_shurdan
+    }
+    3331.1.1 = { holder = rairak_99 }
+    3358.1.1 = { holder = rairak_100 }
+    3399.1.1 = { holder = rairak_101 }
+    3418.1.1 = { holder = rairak_102 }
+}
+
+b_merten = {
+    3358.1.1 = {
+        holder = merten
+        #liege = c_moonlit_cove
+    }
+}
+
+c_khatch_raja = {
+    3289.1.1 = { holder = sihnai_99 }
+    3341.1.1 = { holder = sihnai_100 }
+    3364.1.1 = { holder = sihnai_100b } #Deposes his brother
+    3408.1.1 = { holder = sihnai_102 }
+    3417.1.1 = { holder = sihnai_103 }
+    3428.1.1 = { holder = sihnai_104 }
+    3463.1.1 = { holder = sihnai_105 }
+}
+
+##Corinthe
+k_corinthe = {
+    #Ancient republic of Corinthe
+    2258.1.1 = { holder = corinthe_ancient_001 }
+    2289.1.1 = { holder = corinthe_ancient_002 }
+    2328.1.1 = { holder = corinthe_ancient_003 }
+    2364.1.1 = { holder = corinthe_ancient_004 }
+    2371.1.1 = { holder = pellitine_thrass_5 } #Conquered by Pellitine
+    2385.1.1 = { holder = 0 } #Kingdom formally abolished
+
+}
+
+d_corinthe = {
+    3198.1.1 = { holder = corinthe_96 }
+    3239.1.1 = { holder = corinthe_97b }
+    3248.1.1 = { holder = corinthe_97 }
+    3268.1.1 = { holder = corinthe_98 }
+    3258.1.1 = { liege = e_elsweyr } #Join Mane
+    3276.1.1 = { holder = corinthe_99 }
+    3314.1.1 = { holder = corinthe1_100 }
+    3334.1.1 = { holder = corinthe1_101 }
+    3347.1.1 = { holder = corinthe_100 }
+    3391.2.4 = { holder = corinthe_101 }
+    3406.1.1 = { holder = 0 }
+    #Conquered with Mane's help
+    3455.1.1 = { 
+        holder = jagesh_101
+        liege = e_elsweyr 
+    }
+    3464.1.1 = { holder = jagesh_102 }
+    3486.1.1 = { holder = jagesh_103 }
+    3489.1.1 = { holder = jagesh_103b }
+    3518.1.1 = { holder = jagesh_103c }
+}
+
+c_corinthe = {
+    3360.1.1 = { change_development_level = 12 }
+    3198.1.1 = { holder = corinthe_96 }
+    3239.1.1 = { holder = corinthe_97b }
+    3248.1.1 = { holder = corinthe_97 }
+    3268.1.1 = { holder = corinthe_98 }
+    3276.1.1 = { holder = corinthe_99 }
+    3314.1.1 = { holder = corinthe1_100 }
+    3334.1.1 = { holder = corinthe1_101 }
+    3347.1.1 = { holder = corinthe_100 }
+    3391.2.4 = { holder = corinthe_101 }
+    3406.1.1 = { holder = rahira_102 }
+    3414.1.1 = { holder = rahira_103 }
+    3428.1.1 = { holder = rahira_103b }
+    3443.1.1 = { holder = rahira_104 }
+    3455.1.1 = { holder = jagesh_101 }
+    3464.1.1 = { holder = jagesh_102 }
+    3486.1.1 = { holder = jagesh_103 }
+    3489.1.1 = { holder = jagesh_103b }
+    3518.1.1 = { holder = jagesh_103c }
+}
+
+b_corinthe = {
+    3360.1.1 = { holder = corinthe_100_lover }
+}
+
+c_tornthe = {
+    3220.1.1 = { holder = riha_96 }
+    3250.1.1 = { holder = riha_97 }
+    3258.1.1 = { liege = d_duncori }
+    3278.1.1 = { holder = riha_98 }
+    3315.1.1 = { holder = riha_99 }
+    3334.1.1 = { holder = riha_100 }
+    3364.1.1 = { holder = riha_101b }
+    3406.1.1 = { holder = riha_102 }
+    3439.1.1 = { holder = shiwantith_100 } #Chosen as leader after previous ruler dies heirless
+    #Granted to nobles of Corinte as compensation for its conquest 50 years ago
+    3455.1.1 = { holder = jagesh_101 }
+    3464.1.1 = { holder = jagesh_102 }
+    3486.1.1 = { holder = jagesh_103 }
+    3489.1.1 = { holder = jagesh_103b }
+    3518.1.1 = { holder = jagesh_103c }
+}
+
+c_agamanus = {
+    3198.1.1 = { holder = corinthe_96 }
+    3239.1.1 = { holder = corinthe_97b }
+    3248.1.1 = { holder = corinthe_97 }
+    3268.1.1 = { holder = corinthe_98 }
+    3276.1.1 = { holder = corinthe_99 }
+    3314.1.1 = { holder = corinthe1_100 }
+    3334.1.1 = { holder = corinthe1_101 }
+    3347.1.1 = { holder = corinthe_100 }
+    3391.2.4 = { holder = corinthe_101 }
+    3406.1.1 = { holder = rahira_102 }
+    3414.1.1 = { holder = rahira_103 }
+    3428.1.1 = { holder = rahira_103b }
+    3439.1.1 = { #Conquered by people loyal to Mane
+        holder = jagesh_101
+        liege = e_elsweyr
+    }
+    3455.1.1 = { holder = jagesh_101 }
+    3464.1.1 = { holder = jagesh_102 }
+    3486.1.1 = { holder = jagesh_103 }
+    3489.1.1 = { holder = jagesh_103b }
+    3518.1.1 = { holder = jagesh_103c }
+}
+
+c_alcrest = {
+    3255.1.1 = { holder = rahira_97 }
+    3286.1.1 = { holder = rahira_98 }
+    3307.1.1 = { holder = rahira_99 }
+    3329.1.1 = { holder = rahira_100 }
+    3368.7.11 = { holder = rahira_101 }
+    3389.1.1 = { holder = rahira_102 }
+    3414.1.1 = { holder = rahira_103 }
+    3428.1.1 = { holder = rahira_103b }
+    3443.1.1 = { holder = rahira_104 }
+    3455.1.1 = { holder = shiwantith_100 }
+    3473.1.1 = { holder = shiwantith_101 }
+}
+k_brukreich = {
+    467.1.1 = { holder = brukra_1 }
+    2203.1.1 = { holder = brukra_2 }
+    2241.10.31 = { holder = brukra_3b }
+    2242.1.18 = { holder = brukra_4 }
+    2253.2.13 = { holder = 0 }
+}
+d_brukreich = {
+    467.1.1 = { holder = brukra_1 }
+    2203.1.1 = { holder = brukra_2 }
+    2241.10.31 = { holder = brukra_3b }
+    2242.1.18 = { holder = brukra_4 }
+    2253.2.13 = { holder = 0 }
+    3304.1.1 = { 
+        holder = sioima_98
+        liege = e_elsweyr 
+    }
+    3343.1.1 = { holder = sioima_99 }
+    3357.1.1 = { holder = sioima_100 }
+    3368.5.8 = { holder = sioima_101 }
+    #Conquered by tribe who seceded from Mane
+    3408.1.1 = { holder = 0 }
+    #Restored after Corinte is reconquered
+    3455.1.1 = { 
+        holder = sioima_103
+        liege = e_elsweyr 
+    }
+    3468.1.1 = { holder = sioima_104 }
+    3499.1.1 = { holder = sioima_105 }
+}
+
+c_brukreich = {
+    467.1.1 = { holder = brukra_1 }
+    2203.1.1 = { holder = brukra_2 }
+    2241.10.31 = { holder = brukra_3b }
+    2242.1.18 = { holder = brukra_4 }
+    3304.1.1 = { holder = sioima_98 }
+    3343.1.1 = { holder = sioima_99 }
+    3357.1.1 = { holder = sioima_100 }
+    3368.5.8 = { 
+        holder = sioima_101
+        liege = d_corinthe 
+    }
+    3408.1.1 = { liege = d_duncori } #Subjugated by Duncori
+    3425.1.18 = { holder = sioima_102 }
+    3437.1.1 = { holder = sioima_103 }
+    3455.1.1 = { liege = e_elsweyr }
+    3468.1.1 = { holder = sioima_104 }
+    3499.1.1 = { holder = sioima_105 }
+}
+
+c_duncori_walk = {
+    3255.1.1 = { holder = rahira_97 }
+    3286.1.1 = { holder = rahira_98 }
+    3307.1.1 = { holder = rahira_99 }
+    3329.1.1 = { holder = rahira_100 }
+    3368.7.11 = { holder = rahira_101 }
+    3389.1.1 = { holder = rahira_102 }
+    3414.1.1 = { holder = rahira_103 }
+    3428.1.1 = { holder = rahira_103b }
+    3443.1.1 = { holder = rahira_104 }
+    3455.1.1 = { holder = shiwantith_100 }
+    3473.1.1 = { holder = shiwantith_101 }
+}
+
+#Tenmar
+k_tenmar = {
+    #Existed before Thrassian Plague, was powerful due to all the moon sugar
+    2224.6.13 = { holder = tenmar_1 }
+    2236.3.8 = { holder = tenmar_2 }
+    2237.1.7 = { holder = tenmar_2b }
+    2238.2.1 = { holder = tenmar_2c }
+    2297.2.4 = { holder = tenmar_3 }
+    2301.2.7 = { holder = tenmar_3_husband }
+    2333.8.2 = { holder = tenmar_4 }
+    #Integrated into Pellitine
+    2364.1.1 = { holder = 0 }
+}
+d_tenmar = {
+    2224.6.13 = { holder = tenmar_1 }
+    2236.3.8 = { holder = tenmar_2 }
+    2237.1.7 = { holder = tenmar_2b }
+    2238.2.1 = { holder = tenmar_2c }
+    2297.2.4 = { holder = tenmar_3 }
+    2301.2.7 = { holder = tenmar_3_husband }
+    2333.8.2 = { holder = tenmar_4 }
+    3172.1.1 = { holder = blackheights_94 }
+    3201.1.1 = { 
+        holder = blackheights_95
+        liege = e_pellitine 
+    }
+    3227.1.1 = { holder = blackheights_96 }
+    3247.1.1 = { holder = blackheights_96b }
+    3269.1.1 = { 
+        holder = blackheights_97
+        liege = e_elsweyr 
+    }
+    3306.1.1 = { holder = blackheights_98 }
+    3311.1.1 = { holder = blackheights_99 } 
+    3345.1.1 = { holder = blackheights_100 }
+    3363.1.1 = { holder = blackheights_101 }
+    3408.1.1 = { holder = blackheights_102 }
+    3413.1.1 = { holder = blackheights_102c }
+    3431.1.1 = { holder = blackheights_104 }
+    3441.1.1 = { holder = blackheights_105 }
+    3481.1.1 = { holder = blackheights_106 }
+    3488.1.1 = { holder = blackheights_107 }
+    3494.1.1 = { holder = blackheights_109 }
+}
+c_tenmar = {
+    3360.1.1 = { change_development_level = 7 }
+    2224.6.13 = { holder = tenmar_1 }
+    2236.3.8 = { holder = tenmar_2 }
+    2237.1.7 = { holder = tenmar_2b }
+    2238.2.1 = { holder = tenmar_2c }
+    2297.2.4 = { holder = tenmar_3 }
+    2301.2.7 = { holder = tenmar_3_husband }
+    2333.8.2 = { holder = tenmar_4 }
+    3172.1.1 = { holder = blackheights_94 }
+    3201.1.1 = { holder = blackheights_95 }
+    3227.1.1 = { holder = blackheights_96 }
+    3247.1.1 = { holder = blackheights_96b }
+    3269.1.1 = { holder = blackheights_97 }
+    3306.1.1 = { holder = blackheights_98 }
+    3311.1.1 = { holder = blackheights_99 } 
+    3345.1.1 = { holder = blackheights_100 }
+    3363.1.1 = { holder = blackheights_101 }
+    3408.1.1 = { holder = blackheights_102 }
+    3413.1.1 = { holder = blackheights_102c }
+    3431.1.1 = { holder = blackheights_104 }
+    3441.1.1 = { holder = blackheights_105 }
+    3481.1.1 = { holder = blackheights_106 }
+    3488.1.1 = { holder = blackheights_107 }
+    3494.1.1 = { holder = blackheights_109 }
+}
+c_khenarthi_breath = {
+    3360.1.1 = { change_development_level = 6 }
+    3342.1.1 = {
+        holder = khen_breath_100
+        liege = d_tenmar
+    }
+    3389.1.1 = { holder = khen_breath_101 }
+    3424.1.1 = { holder = khen_breath_102 }
+    3489.1.1 = { holder = khen_breath_eso }
+}
+c_radarji = {
+    3303.1.1 = { holder = pridehome_001 }
+    3302.1.1 = { liege = e_elsweyr }
+    3366.1.1 = { holder = pridehome_002 }
+    3396.1.1 = { holder = pridehome_003 }
+    3423.1.1 = { holder = pridehome_004 }
+}
+
+d_pride_of_alkosh = {
+    2744.1.1 = { holder = pridehome_999 }
+    2754.1.1 = { holder = 0 }
+    3303.1.1 = {
+        holder = pridehome_001
+        government = landed_order_government
+    }
+    3302.1.1 = { liege = e_elsweyr }
+    3366.1.1 = { holder = pridehome_002 }
+    3396.1.1 = { holder = pridehome_003 }
+    3423.1.1 = { holder = pridehome_004 }
+}
+c_pridehome = {
+    2744.1.1 = { holder = pridehome_999 }
+    3315.1.1 = { 
+        holder = pridehome_001
+        liege = e_elsweyr 
+    }
+    3366.1.1 = { holder = pridehome_002 }
+    3396.1.1 = { holder = pridehome_003 }
+    3423.1.1 = { holder = pridehome_004 }
+}
+c_new_moon = {
+    3295.1.1 = { 
+        holder = radarji_98
+        liege = d_tenmar 
+    }
+    3321.1.1 = { holder = radarji_99 }
+    3339.1.1 = { holder = radarji_100 }
+    3365.1.1 = { holder = radarji_101 }
+    3394.1.1 = { holder = radarji_102 }
+    3428.1.1 = { holder = radarji_103 }
+    3434.1.1 = { holder = radarji_103b }
+    3439.1.1 = { holder = radarji_104 }
+    3493.1.1 = { holder = radarji_105b }
+}
+
+#Created by Mane to give autonomy to tribals in Corinthe
+d_duncori = {
+    3258.1.1 = { 
+        holder = rahira_97
+        liege = e_elsweyr 
+    }
+    3286.1.1 = { holder = rahira_98 }
+    3307.1.1 = { holder = rahira_99 }
+    3329.1.1 = { holder = rahira_100 }
+    3368.7.11 = { holder = rahira_101 }
+    3389.1.1 = { holder = rahira_102 }
+    3406.1.1 = { liege = 0 } #Use Mane's death to declare independence
+    3414.1.1 = { holder = rahira_103 }
+    3428.1.1 = { holder = rahira_103b }
+    3443.1.1 = { holder = rahira_104 }
+    #New tribal leader supported by Mane
+    3455.1.1 = { 
+        holder = shiwantith_100
+        liege = e_elsweyr
+    }
+    3473.1.1 = { holder = shiwantith_101 }
+}
+
+##Alabaster
+#k_alabaster Never existed as a "kingdom"
+
+d_alabaster = {
+    2831.1.1 = { 
+        holder = alabaster_ancient_001
+        liege = e_pellitine 
+    }
+    2862.5.4 = { holder = bamaoor_100 }
+    3068.3.13 = { holder = bamaoor_101 }
+    3111.12.18 = { holder = bamaoor_102 }
+    3167.3.12 = { holder = alabaster_94 }
+    3181.9.6 = { holder = alabaster_95 }
+    3217.11.23 = { holder = alabaster_96 }
+    3236.2.3 = { 
+        holder = alabaster_97
+        liege = e_elsweyr 
+    }
+    3283.4.5 = { holder = alabaster_98 }
+    3306.7.8 = { holder = alabaster_99 }
+    3348.12.2 = { holder = alabaster_100 }
+    3369.11.9 = { holder = ahjabi_100 } #Alabaster goes to branch still following Many Paths
+    3372.5.15 = { holder = ahjabi_101 }
+    3373.7.23 = { holder = ahjabi_103 }
+    3404.9.22 = { holder = ahjabi_104 }
+    3429.6.14 = { holder = ahjabi_105b }
+    3453.10.7 = { holder = ahjabi_106 }
+    3472.10.28 = { holder = ahjabi_108 }
+    3486.5.11 = { holder = ahjabi_107b }
+    3487.3.11 = { holder = 0 } #Alabaster completely falls apart during Knahaten
+    3490.1.1 = { #Order restored by Mane
+        holder = zaban_004
+        liege = e_elsweyr 
+    }
+}
+
+c_alabaster = {
+    3360.1.1 = { change_development_level = 12 }
+    2862.5.4 = { holder = bamaoor_100 }
+    3068.3.13 = { holder = bamaoor_101 }
+    3111.12.18 = { holder = bamaoor_102 }
+    3167.3.12 = { holder = alabaster_94 }
+    3181.9.6 = { holder = alabaster_95 }
+    3217.11.23 = { holder = alabaster_96 }
+    3236.2.3 = { holder = alabaster_97 }
+    3283.4.5 = { holder = alabaster_98 }
+    3306.7.8 = { holder = alabaster_99 }
+    3348.12.2 = { holder = alabaster_100 }
+    3369.11.9 = { holder = ahjabi_100 } #Alabaster goes to branch still following Many Paths
+    3372.5.15 = { holder = ahjabi_101 }
+    3373.7.23 = { holder = ahjabi_103 }
+    3404.9.22 = { holder = ahjabi_104 }
+    3429.6.14 = { holder = ahjabi_105b }
+    3453.10.7 = { holder = ahjabi_106 }
+    3472.10.28 = { holder = ahjabi_108 }
+    3486.5.11 = { holder = ahjabi_107b }
+    3490.1.1 = { holder = zaban_004 }
+}
+
+c_dukriit = {
+    3360.1.1 = { change_development_level = 6 }
+    3350.1.1 = { liege = d_senchal }
+	3360.1.1 = { holder = legionary_001 }
+    3379.1.1 = { holder = legionary_002 }
+    3400.1.1 = { holder = legionary_003 }
+    3432.1.1 = { 
+        holder = legionary_004
+        liege = d_alabaster 
+    }
+    3461.1.1 = { holder = legionary_005 }
+}
+
+c_buriik_bo = {
+    2862.5.4 = { holder = bamaoor_100 }
+    3068.3.13 = { holder = bamaoor_101 }
+    3111.12.18 = { holder = bamaoor_102 }
+    3167.3.12 = { holder = alabaster_94 }
+    3181.9.6 = { holder = alabaster_95 }
+    3217.11.23 = { holder = alabaster_96 }
+    3236.2.3 = { holder = alabaster_97 }
+    3283.4.5 = { holder = alabaster_98 }
+    3306.7.8 = { holder = alabaster_99 }
+    3348.12.2 = { holder = alabaster_100 }
+    3369.11.9 = { holder = ahjabi_100 } #Alabaster goes to branch still following Many Paths
+    3372.5.15 = { holder = ahjabi_101 }
+    3373.7.23 = { holder = ahjabi_103 }
+    3404.9.22 = { holder = ahjabi_104 }
+    3429.6.14 = { holder = ahjabi_105b }
+    3453.10.7 = { holder = ahjabi_106 }
+    3472.10.28 = { holder = ahjabi_108 }
+    3486.5.11 = { holder = ahjabi_107b }
+    3490.1.1 = { holder = zaban_004 }
+}
+
+c_nicandra = {
+    3274.1.1 = {
+        holder = nicandra_98
+        liege = d_alabaster
+    }
+    3312.1.1 = { holder = nicandra_99 }
+    3334.1.1 = { holder = nicandra_100 }
+    3382.1.1 = { holder = nicandra_101 }
+    3418.1.1 = { holder = nicandra_102 }
+    3441.1.1 = { holder = nicandra_103 }
+    3478.1.1 = { holder = nicandra_104 }
+    3501.1.1 = { holder = nicandra_105 }
+}
+
+d_darkarn = {
+    467.1.1 = { holder = brukra_1 }
+    2203.1.1 = { holder = brukra_2 }
+    2241.10.31 = { holder = 0 }
+    3240.1.1 = { holder = alabaster_97 }
+    3283.4.5 = { holder = alabaster_98 }
+    3306.7.8 = { holder = alabaster_98_wife } #Regency
+    3310.1.29 = { 
+        holder = darkarn_100
+        liege = e_elsweyr 
+    }
+    3368.7.9 = { holder = darkarn_101 }
+    3411.8.21 = { holder = darkarn_102 }
+    3416.11.2 = { holder = darkarn_103 }
+    3423.3.29 = { holder = darkarn_104 }
+    3459.10.11 = { holder = darkarn_105 }
+    3471.1.4 = { holder = darkarn_106 }
+    3486.1.1 = { #Peryite cultist takes over
+        holder = skromukhrass_001
+        liege = 0 
+    }
+    3498.1.1 = { #Reconquered by anequinans fleeing Euraxia
+        holder = oviit_105
+        liege = e_elsweyr 
+    }
+    3531.1.1 = { holder = oviit_106 }
+}
+c_darkarn = {
+    3360.1.1 = { change_development_level = 7 }
+    467.1.1 = { holder = brukra_1 }
+    2203.1.1 = { holder = brukra_2 }
+    3240.1.1 = { holder = alabaster_97 }
+    3283.4.5 = { holder = alabaster_98 }
+    3306.7.8 = { holder = alabaster_98_wife } #Regency
+    3310.1.29 = { holder = darkarn_100 }
+    3368.7.9 = { holder = darkarn_101 }
+    3411.8.21 = { holder = darkarn_102 }
+    3416.11.2 = { holder = darkarn_103 }
+    3423.3.29 = { holder = darkarn_104 }
+    3459.10.11 = { holder = darkarn_105 }
+    3471.1.4 = { holder = darkarn_106 }
+    3486.1.1 = { holder = skromukhrass_001 }
+    3498.1.1 = { holder = oviit_105 }
+    3531.1.1 = { holder = oviit_106 }
+}
+c_duncinthe = {
+    3324.1.1 = { holder = darkarn_100 }
+    3358.1.1 = { 
+        holder = duncinthe_001
+        liege = d_darkarn 
+    }
+    3391.1.1 = { holder = duncinthe_002 }
+    3404.1.1 = { holder = duncinthe_003 }
+    3437.1.1 = { holder = duncinthe_004 }
+    3462.1.1 = { holder = duncinthe_005 }
+    3486.1.1 = { holder = duncinthe_005b }
+}
+
+c_rivya = { #Many Paths counts of Rivya
+    3304.1.1 = { holder = rivya_001 }
+    3331.1.1 = { 
+        holder = rivya_002
+        liege = d_alabaster
+    }
+    3368.1.1 = { holder = rivya_003 }
+    3373.1.1 = { holder = duncinthe_001 } #Granted to loyal Darkarn vassal
+    3391.1.1 = { holder = duncinthe_002 }
+    3404.1.1 = { holder = duncinthe_003 }
+    3437.1.1 = { holder = duncinthe_004 }
+    3462.1.1 = { holder = duncinthe_005 }
+    3486.1.1 = { holder = duncinthe_005b }
+}
+c_gazan = {
+    3324.1.1 = { holder = darkarn_100 }
+    3368.7.9 = { holder = darkarn_101 }
+    3411.8.21 = { holder = darkarn_102 }
+    3416.11.2 = { holder = darkarn_103 }
+    3423.3.29 = { holder = darkarn_104 }
+    3459.10.11 = { holder = darkarn_105 }
+    3471.1.4 = { holder = darkarn_106 }
+    3486.1.1 = { holder = skromukhrass_001 }
+    3498.1.1 = { holder = oviit_105 }
+}
+c_sonne = {
+    3261.1.1 = { holder = anikujo_97 }
+    3287.1.1 = { holder = anikujo_98 }
+    3319.1.1 = { holder = anikujo_99 }
+    3344.1.1 = { holder = anikujo_100 }
+    3371.1.1 = { holder = anikujo_101 }
+    3392.1.1 = { holder = anikujo_102b }
+    3399.1.1 = { holder = anikujo_101b }
+    3407.1.1 = { holder = darkarn_103b } #Chiefdom goes to Darkarn relative
+    3420.1.1 = { holder = dobasti_100 }
+    3441.1.1 = { holder = dobasti_101 }
+    3463.1.1 = { holder = dobasti_102 }
+}
+#Created by Mane to give autonomy to tribals in Alabaster
+d_sonne = {
+    3261.1.1 = { 
+        holder = anikujo_97
+        liege = e_elsweyr 
+    }
+    3287.1.1 = { holder = anikujo_98 }
+    3319.1.1 = { holder = anikujo_99 }
+    3344.1.1 = { holder = anikujo_100 }
+    3371.1.1 = { holder = anikujo_101 }
+    3392.1.1 = { holder = anikujo_102b }
+    3399.1.1 = { holder = anikujo_101b }
+    3407.1.1 = { holder = darkarn_103b } #Chiefdom goes to Darkarn relative
+    3420.1.1 = { holder = dobasti_100 }
+    3441.1.1 = { holder = dobasti_101 }
+    3463.1.1 = { holder = dobasti_102 }
+    3497.1.1 = { holder = dobasti_103 }
+}
+k_helkarn = {
+    2248.1.1 = { holder = helkarn_ancient_001 } #Ruler during Thrassian plague
+    2278.1.1 = { holder = helkarn_ancient_002 }
+    2308.1.1 = { holder = anequina_thrass_4 } #Conquered by Anequina
+    2321.1.1 = { holder = 0 } #Formally abolished
+}
+d_helkarn = {
+    2248.1.1 = { holder = helkarn_ancient_001 } #Ruler during Thrassian plague
+    2278.1.1 = { holder = helkarn_ancient_002 }
+    2308.1.1 = { holder = anequina_thrass_4 } #Conquered by Anequina
+    2321.1.1 = { holder = 0 } #Formally abolished
+    3262.1.1 = { holder = helkarn_ridthar }
+    3277.1.1 = { holder = alabaster_98c } #Alabaster occupy Helkarn
+    3307.1.1 = { holder = alabaster_98c1 }
+    3332.1.1 = { holder = helkarn_100 } #Many Paths take Helkarn back
+    3368.1.1 = { holder = helkarn_101 }
+    3388.1.1 = { holder = helkarn_102 }
+    3418.1.1 = { holder = helkarn_103 }
+    3432.1.1 = { holder = helkarn_104 }
+}
+c_helkarn = {
+    2248.1.1 = { holder = helkarn_ancient_001 } #Ruler during Thrassian plague
+    2278.1.1 = { holder = helkarn_ancient_002 }
+	2308.1.1 = { holder = anequina_thrass_4 } #Conquered by Anequina
+    3262.1.1 = { holder = helkarn_ridthar }
+    3277.1.1 = { holder = alabaster_98c } #Alabaster occupy Helkarn
+    3307.1.1 = { holder = alabaster_98c1 }
+    3332.1.1 = { holder = helkarn_100 } #Many Paths take Helkarn back
+    3368.1.1 = { holder = helkarn_101 }
+    3388.1.1 = { holder = helkarn_102 }
+    3418.1.1 = { holder = helkarn_103 }
+    3432.1.1 = { holder = helkarn_104 }
+    3475.1.1 = { holder = dobasti_102 } #Conquered by Two Moons
+    3497.1.1 = { holder = dobasti_103 }
+}
+c_hallgreen = {
+    3332.1.1 = { holder = helkarn_100 }
+    3368.1.1 = { 
+        holder = helkarn_101b 
+        liege = d_helkarn
+    }
+    3386.1.1 = { holder = helkarn_tm_100 }
+    3401.1.1 = { liege = k_rimmen } #Become vassals of Rimmen during war with Alabaster
+    3421.1.1 = { holder = helkarn_tm_101 }
+    3442.1.1 = { holder = helkarn_tm_101b }
+    3445.1.1 = { holder = helkarn_tm_102 }
+}
+c_river_keep = {
+    3261.1.1 = { holder = anikujo_97 }
+    3287.1.1 = { holder = anikujo_98 }
+    3319.1.1 = { holder = anikujo_99 }
+    3344.1.1 = { holder = anikujo_100 }
+    3371.1.1 = { holder = anikujo_101 }
+    3392.1.1 = { holder = anikujo_102b }
+    3399.1.1 = { holder = anikujo_101b }
+    3407.1.1 = { holder = darkarn_103b } #Chiefdom goes to Darkarn relative
+    3420.1.1 = { holder = dobasti_100 }
+    3441.1.1 = { holder = dobasti_101 }
+    3463.1.1 = { holder = dobasti_102 }
+    3497.1.1 = { holder = dobasti_103 }
+}
+
+#d_ahjabi
+c_ahjabi = {
+    3250.1.1 = { holder = ahjabi_999 }
+    3274.1.1 = { holder = alabaster_97 }
+    3283.4.5 = { holder = alabaster_98 }
+    3306.7.8 = { holder = ahjabi_99 }
+    3358.1.1 = { 
+        holder = ahjabi_100
+        liege = d_alabaster 
+    }
+    3372.5.15 = { holder = ahjabi_101 }
+    3373.7.23 = { holder = ahjabi_103 }
+    3404.9.22 = { holder = ahjabi_104 }
+    3429.6.14 = { holder = ahjabi_105b }
+    3453.10.7 = { holder = ahjabi_106 }
+    3472.10.28 = { holder = ahjabi_108 }
+    3486.5.11 = { holder = ahjabi_107b }
+    3487.3.11 = { #Taken by Zabasti after Alabaster collapses
+        holder = zabasti_104
+        liege = e_elsweyr #Join Mane 
+    }
+}
+c_saimsil = {
+    3337.1.1 = { 
+        holder = ahjabi_100
+        liege = d_alabaster  
+    }
+    3372.5.15 = { holder = ahjabi_101 }
+    3373.7.23 = { holder = ahjabi_103 }
+    3404.9.22 = { holder = ahjabi_104 }
+    3429.6.14 = { holder = ahjabi_105b }
+    3453.10.7 = { holder = ahjabi_106 }
+    3472.10.28 = { holder = ahjabi_108 }
+    3486.5.11 = { holder = ahjabi_107b }
+    3487.3.11 = { #Taken by Zabasti after Alabaster collapses
+        holder = zabasti_104
+        liege = e_elsweyr #Join Mane 
+    }
+}
+c_sagos = {
+    3337.1.1 = { 
+        holder = ahjabi_100
+        liege = d_alabaster  
+    }
+    3372.5.15 = { holder = ahjabi_101 }
+    3373.7.23 = { holder = darkarn_101 } #Given to Darkarn
+    3411.8.21 = { 
+        holder = zabasti_100
+        liege = d_darkarn 
+    }
+    3427.1.1 = { holder = zabasti_101 }
+    3434.1.1 = { holder = zabasti_102 }
+    3479.1.1 = { holder = zabasti_103 }
+    3486.1.1 = { liege = 0 } #Break away from Peryite cultist
+    3487.7.22 = { holder = zabasti_104 }
+    3487.9.2 = { holder = skromukhrass_001 } #Taken by Peryite cultist
+    3494.1.1 = { #Succesful rebellion
+        holder = arozkiit_100
+        liege = e_elsweyr 
+    }
+}
+
+c_habykali = {
+    3295.1.1 = { holder = khabis_98 }
+    3316.1.1 = { 
+        holder = khabis_99
+        liege = d_alabaster
+    }
+    3353.1.1 = { holder = khabis_100 }
+    3382.1.1 = { holder = khabis_101 }
+    3373.1.1 = { liege = d_darkarn } #Concession by Alabaster after uprising
+    3421.1.1 = { holder = khabis_102 }
+    3490.1.1 = { liege = e_elsweyr } #Join Mane
+}
+##Torval
+k_torval = {
+    620.1.1 = { holder = mane_mp_001 }
+    1200.1.1 = { holder = mane_mp_002 }
+    2208.1.1 = { holder = mane_mp_003 }
+    2260.1.1 = { holder = 0 }
+    3256.1.1 = { holder = mane_001 }
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+	3482.1.1 = { holder = mane_005 }
+	3506.1.1 = { holder = mane_shazah }
+}
+
+d_torval = {
+    620.1.1 = { holder = mane_mp_001 }
+    1200.1.1 = { holder = mane_mp_002 }
+    2208.1.1 = { holder = mane_mp_003 }
+    2526.1.1 = { holder = mane_mp_93 }
+    2611.8.24 = { holder = mane_mp_94 }
+    2705.1.20 = { holder = mane_mp_95 }
+    2784.3.5 = { holder = mane_mp_96 }
+    2871.12.17 = { holder = mane_mp_97 }
+    2967.5.9 = { holder = mane_mp_98 }
+    3043.2.2 = { holder = mane_mp_99 }
+    3128.3.22 = { holder = mane_mp_100 }
+    3210.2.24 = { holder = mane_001 }
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+	3482.1.1 = { holder = mane_005 }
+	3506.1.1 = { holder = mane_shazah }
+}
+c_torval = {
+    3360.1.1 = { change_development_level = 13 }
+    620.1.1 = { holder = mane_mp_001 }
+    1200.1.1 = { holder = mane_mp_002 }
+    2208.1.1 = { holder = mane_mp_003 }
+    2526.1.1 = { holder = mane_mp_93 }
+    2611.8.24 = { holder = mane_mp_94 }
+    2705.1.20 = { holder = mane_mp_95 }
+    2784.3.5 = { holder = mane_mp_96 }
+    2871.12.17 = { holder = mane_mp_97 }
+    2967.5.9 = { holder = mane_mp_98 }
+    3043.2.2 = { holder = mane_mp_99 }
+    3128.3.22 = { holder = mane_mp_100 }
+    3210.2.24 = { holder = mane_001 }
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+	3482.1.1 = { holder = mane_005 }
+	3506.1.1 = { holder = mane_shazah }
+}
+c_byshag = {
+    3210.2.24 = { holder = mane_001 }
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+}
+c_chajzira = {
+    3210.2.24 = { holder = mane_001 }
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+}
+c_chasegrove = {
+    3210.2.24 = { holder = mane_001 }
+    3310.7.8 = { holder = mane_002 }
+    3385.6.19 = { holder = mane_003 }
+    3405.7.14 = { holder = mane_004 }
+}
+
+#d_portneu
+
+c_portneu = {
+    3276.1.1 = { 
+        holder = portneu_97
+        liege = e_elsweyr 
+    }
+    3317.1.1 = { holder = portneu_98 }
+    3321.1.1 = { holder = portneu_99 }
+    3350.1.1 = { holder = portneu_100 }
+    3394.1.1 = { holder = portneu_101 }
+    3384.7.2 = { holder = portneu_101 }
+    3415.12.20 = { holder = portneu_102b }
+    3434.3.18 = { holder = portneu_103 }
+    3463.1.1 = { holder = pornteu_104 }
+    3487.1.1 = { holder = portneu_105 }
+}
+c_eaglewatch = {
+    3293.5.9 = { 
+        holder = zarak_98
+        liege = e_elsweyr 
+    }
+    3305.8.16 = { holder = zarak_99 }
+    3343.5.14 = { holder = zarak_100 }
+    3379.8.22 = { holder = zarak_101 }
+    3410.1.1 = { holder = zarak_102 }
+    3426.1.1 = { holder = zarak_103b }
+    3437.1.1 = { holder = zarak_104 }
+    3481.1.1 = { holder = zarak_105 }
+}
+c_abyalia = {
+    3306.1.1 = {
+        holder = barurak_98
+        liege = e_elsweyr
+    }
+    3339.1.1 = { holder = barurak_99 }
+    3352.1.1 = { holder = barurak_100 }
+    3407.1.1 = { holder = barurak_101 }
+}
+
+#d_heimthor
+c_heimthor = {
+    3258.1.1 = { 
+        holder = heimthor_98
+        liege = e_elsweyr 
+    }
+    3290.1.1 = { holder = heimthor_99 }
+    3317.1.1 = { holder = heimthor_100 }
+    3363.1.1 = { holder = heimthor_101 }
+    3384.1.1 = { holder = heimthor_102 }
+    3410.1.1 = { holder = heimthor_103 }
+    3415.1.1 = { holder = heimthor_103b }
+    3439.1.1 = { holder = heimthor_104 }
+    3466.1.1 = { holder = heimthor_105 }
+    3480.1.1 = { holder = heimthor_106 }
+    3482.3.1 = { holder = heimthor_106c }
+    3482.10.15 = { holder = heimthor_106d }
+    3483.7.8 = { holder = heimthor_107 }
+}
+c_khajay = {
+    3286.1.1 = {
+        holder = mahabus_98
+        liege = e_elsweyr
+    }
+    3323.1.1 = { holder = mahabus_99 }
+    3349.1.1 = { holder = mahabus_100 }
+    3486.1.1 = { holder = mahabus_101 }
+}
+
+d_xylo = {
+    3276.1.1 = { holder = xylo_97 }
+    3314.1.1 = { 
+        holder = xylo_98
+        liege = e_elsweyr 
+    }
+    3328.6.2 = { holder = xylo_99 }
+    3359.6.7 = { holder = xylo_100 }
+    3399.9.29 = { holder = xylo_101 }
+    3417.3.18 = { holder = xylo_102 }
+    3420.1.1 = { holder = xylo_103 }
+    3442.1.1 = { holder = xylo_104 }
+    3476.1.1 = { holder = xylo_105 }
+    3489.1.1 = { holder = xylo_106 }
+}
+
+c_artay = {
+    3276.1.1 = { holder = xylo_97 }
+    3314.1.1 = { holder = xylo_98 }
+    3328.6.2 = { holder = xylo_99 }
+    3359.6.7 = { holder = xylo_100 }
+    3399.9.29 = { holder = xylo_101 }
+    3417.3.18 = { holder = xylo_102 }
+    3420.1.1 = { holder = xylo_103 }
+    3442.1.1 = { holder = xylo_104 }
+    3476.1.1 = { holder = xylo_105 }
+    3489.1.1 = { holder = xylo_106 }
+}
+c_zelinin = {
+    3250.1.1 = { holder = chasegrove_98 }
+    3307.1.1 = { holder = chasegrove_99 }
+    3340.1.1 = { 
+        holder = chasegrove_100
+        liege = d_xylo 
+    }
+    3382.2.4 = { holder = chasegrove_101 }
+    3400.1.1 = { holder = chasegrove_102 }
+    3426.1.1 = { holder = chasegrove_103 }
+    3452.1.1 = { holder = chasegrove_104 }
+    3491.1.1 = { holder = chasegrove_105 }
+}
+
+c_agrotis = {
+    3279.1.1 = { holder = agrotis_98 }
+    3310.1.1 = { 
+        holder = agrotis_99
+        liege = d_xylo 
+    }
+    3337.1.1 = { holder = agrotis_100 }
+    3378.1.1 = { holder = agrotis_101 }
+}
+
+#Anequina
+e_anequina = {
+    447.1.1 = { holder = anequina_darloc_brae }
+    500.1.1 = { holder = 0 }
+    #Unification of Northern Elsweyr after Thrassian plague
+    2260.1.1 = { holder = anequina_thrass_2 }
+    2289.11.9 = { holder = anequina_thrass_3 }
+    2302.5.22 = { holder = anequina_thrass_4 }
+    #Late 1E
+    2654.1.1 = { holder =  anequina_78 }
+    2672.2.6 = { holder = anequina_79 }
+    2704.4.13 = { holder = anequina_80 }
+    2710.6.8 = { holder = anequina_80b }
+    2724.9.20 = { holder = anequina_81 }
+    2741.7.4 = { holder = anequina_81b }
+    2749.11.25 = { holder = anequina_82 }
+    2788.3.5 = { holder = anequina_83 }
+    2814.1.18 = { holder = anequina_84 }
+    2855.5.16 = { holder = anequina_84b }
+    2863.3.5 = { holder = anequina_85 }
+    2907.8.9 = { holder = anequina_86 }
+    #2E
+    2926.12.8 = { holder = anequina_86b }
+    2947.3.18 = { holder = anequina_87 }
+    2983.1.21 = { holder = anequina_88 }
+    3013.5.12 = { holder = anequina_89 }
+    3041.2.10 = { holder = anequina_90 }
+    3067.5.8 = { holder = anequina_90b }
+    3094.4.11 = { holder = anequina_90c }
+    3101.12.23 = { holder = anequina_91 }
+    3128.3.22 = { holder = anequina_92 }
+    3161.3.7 = { holder = anequina_93 }
+    3184.1.26 = { holder = anequina_94 }
+    3213.3.15 = { holder = anequina_95 }
+    3226.1.12 = { holder = anequina_96 }
+    3246.10.20 = { holder = 0 }
+}
+
+k_anequina = {
+    -570.1.1 = { holder = nequinal_001 }
+    447.1.1 = { holder = anequina_darloc_brae }
+    2209.1.1 = { holder = anequina_thrass_1 }
+    2237.8.14 = { holder = anequina_thrass_2b }
+    2237.8.28 = { holder = anequina_thrass_2 }
+    2289.11.9 = { holder = anequina_thrass_3 }
+    2302.5.22 = { holder = anequina_thrass_4 }
+    #Late 1E
+    2654.1.1 = { holder =  anequina_78 }
+    2672.2.6 = { holder = anequina_79 }
+    2704.4.13 = { holder = anequina_80 }
+    2710.6.8 = { holder = anequina_80b }
+    2724.9.20 = { holder = anequina_81 }
+    2741.7.4 = { holder = anequina_81b }
+    2749.11.25 = { holder = anequina_82 }
+    2788.3.5 = { holder = anequina_83 }
+    2814.1.18 = { holder = anequina_84 }
+    2855.5.16 = { holder = anequina_84b }
+    2863.3.5 = { holder = anequina_85 }
+    2907.8.9 = { holder = anequina_86 }
+    #2E
+    2926.12.8 = { holder = anequina_86b }
+    2947.3.18 = { holder = anequina_87 }
+    2983.1.21 = { holder = anequina_88 }
+    3013.5.12 = { holder = anequina_89 }
+    3041.2.10 = { holder = anequina_90 }
+    3067.5.8 = { holder = anequina_90b }
+    3094.4.11 = { holder = anequina_90c }
+    3101.12.23 = { holder = anequina_91 }
+    3128.3.22 = { holder = anequina_92 }
+    3161.3.7 = { holder = anequina_93 }
+    3184.1.26 = { holder = anequina_94 }
+    3213.3.15 = { holder = anequina_95 }
+    3226.1.12 = { holder = anequina_96 }
+    3246.10.20 = { holder = 0 }
+    #After collapse of Confederacy
+    3256.5.9 = { 
+        holder = anequina_98
+        #liege = e_elsweyr - are setup as Tributaries
+    }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 }
+    3369.1.25 = { holder = anequina_101 }
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { 
+        holder = anequina_105
+        liege = e_elsweyr #Fully join Mane after rest of Elsweyr is united
+    }
+    3496.10.9 = { holder = 0 }
+}
+
+##Rimmen
+k_rimmen = {
+    3360.1.1 = { change_development_level = 5 } #Trade hub between Nibenay and Anequina
+    447.1.1 = { holder = anequina_darloc_brae }
+    2050.1.1 = { holder = rimmen_ancient_riman }
+    2217.1.1 = { holder = soloni_1 }
+    2245.7.12 = { holder = soloni_2 }
+    2284.4.3 = { holder = 0 }
+    3256.5.9 = { #Brae lose control of Anequina, but still rule Rimmen
+        holder = anequina_98 
+        #liege = e_elsweyr - are setup as Tributaries
+    }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 }
+    #Rimmen conquered by Rimmenese duchess in the wake of collapse of Potentate and Mane losing large parts of Anequina
+    3353.6.18 = { holder = pardus_100 }
+    3364.10.28 = { holder = pardus_102 } #Savlian III, 'King Savlian of Rimmen' from Lore
+    3374.1.1 = { holder = anequina_101 }
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { holder = anequina_105 }
+    3496.10.9 = {
+        holder = tharn1_102
+        effect = { title:k_rimmen = { set_coa = k_euraxian_rimmen } }
+    }
+    3508.1.1 = { 
+        holder = anequina_106
+        liege = e_elsweyr 
+    }
+    3555.1.1 = { holder = anequina_107 }
+}
+
+#Rimmen
+d_rimmen = {
+    2050.1.1 = { holder = rimmen_ancient_riman }
+    2217.1.1 = { holder = soloni_1 }
+    2245.7.12 = { holder = soloni_2 }
+    2284.4.3 = { holder = soloni_2b }
+    #2E
+    3235.1.1 = { 
+        holder = soloni_100
+        liege = e_anequina
+    }
+	3251.1.1 = { holder = 0 }
+    #After collapse of Confederacy
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 }
+    #Rimmen conquered by Rimmenese duchess in the wake of collapse of Potentate and Mane losing large parts of Anequina
+    3353.6.18 = { holder = pardus_100 }
+    3364.10.28 = { holder = pardus_102 } #Savlian III, 'King Savlian of Rimmen' from Lore
+    3374.1.1 = { holder = anequina_101 } #Ranabia finishes the war for the duchy in the same year she takes the throne
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { holder = anequina_105 }
+    3496.10.9 = { holder = tharn1_102 }
+}
+
+c_rimmen = {
+    3360.1.1 = { change_development_level = 8 }
+    3370.1.1 = { change_development_level = 12 } #Influx of Akaviri refugees
+    447.1.1 = { holder = anequina_darloc_brae }
+    2050.1.1 = { holder = rimmen_ancient_riman }
+    2217.1.1 = { holder = soloni_1 }
+    2245.7.12 = { holder = soloni_2 }
+    2284.4.3 = { holder = soloni_2b }
+    #2E
+	3235.1.1 = { holder = soloni_100 }
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 }
+    #Rimmen conquered by Rimmenese duchess in the wake of collapse of Potentate and Mane losing large parts of Anequina
+    3353.6.18 = { holder = pardus_100 }
+    3364.10.28 = { holder = pardus_102 } #Savlian III, 'King Savlian of Rimmen' from Lore
+    3374.1.1 = { holder = anequina_101 } #Rimmen is definitively back into Khajiit hands
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { holder = anequina_105 }
+    3496.10.9 = { holder = tharn1_102 }
+}
+c_sandswirl = {
+    3355.1.1 = { holder = khaspoor_99 } #Conquered by tribal khajiit during Camilla's conquests
+    3359.1.1 = {
+		holder = khaspoor_100
+		liege = k_rimmen #Submit to now stronger Rimmen
+	}
+    3390.1.1 = { holder = khaspoor_101 }
+    3408.1.1 = { holder = khaspoor_102 }
+    3442.1.1 = { holder = khaspoor_103 }
+}
+c_chasemoor = {
+    3360.1.1 = { change_development_level = 6 }
+    3358.1.1 = { holder = khaspoor_99 }
+	3359.1.2 = { holder = khaspoor_100 }
+    3368.1.1 = { holder = pardus_102 } #King seizes land
+    3374.1.1 = { holder = anequina_101 } #Rimmen is definitively back into Khajiit hands
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { holder = anequina_105 }
+    3496.10.9 = { holder = tharn1_102 }
+}
+c_srendarr_cradle = {
+    3360.1.1 = { change_development_level = 5 }
+    3370.1.1 = { change_development_level = 6 } #Akaviri refugees
+    3340.1.1 = { 
+        holder = srendarr_cradle_001
+        liege = k_rimmen 
+    }
+    3369.1.1 = { #Switch to Anequina
+        liege = k_anequina
+    }
+    3384.1.1 = { 
+        holder = srendarr_cradle_002
+        liege = k_rimmen 
+    }
+    3410.1.1 = { holder = srendarr_cradle_003 }
+    3440.1.1 = { holder = srendarr_cradle_004 }
+    3469.1.1 = { holder = srendarr_cradle_005 }
+}
+
+c_hakoshae = {
+    3370.1.1 = { change_development_level = 6 } #Akaviri refugees
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 }
+    #Rimmen conquered by Rimmenese duchess in the wake of collapse of Potentate and Mane losing large parts of Anequina
+    3353.6.18 = { holder = pardus_100 }
+    3364.10.28 = { holder = pardus_102 }
+    3365.1.1 = { #Given that land as part of their settlement area
+        holder = kaie_100
+        liege = k_rimmen
+    }
+    3381.1.1 = { holder = kaie_101 }
+    3438.1.1 = { holder = kaie_102 }
+    3472.1.1 = { holder = kaie_103 }
+    3488.1.1 = { holder = kaie_104 }
+    3499.1.1 = { holder = kaie_105 }
+}
+
+c_scar_edge = {
+    3360.1.1 = { change_development_level = 3 }
+    3301.1.1 = { holder = haraima_99 }
+    3323.1.1 = { holder = haraima_100 }
+    3369.5.4 = { holder = haraima_101 }
+    3380.7.2 = { holder = haraima_102 }
+    3402.5.13 = { #Conquered by Rimmen 
+        holder = khamim_101
+        liege = k_anequina 
+    }
+    3417.2.8 = { holder = khamim_102 }
+    3436.1.1 = { holder = khamim_103 }
+    3500.1.1 = { holder = raihir_001 }
+}
+
+#Rim Valley
+d_rim_valley = {
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = shirrassa_100 }
+    3354.7.11 = { holder = pardus_100 } #Conquered a bit later by Camilla
+    3364.10.28 = { holder = pardus_102 }
+    3366.1.1 = { holder = anequina_100 } #Padala conquers the darkhor and convines furia to switch
+    3369.1.25 = { holder = anequina_101 }
+    3374.1.1 = { #Duchy given to cousin after Rimmen is reconquered
+        holder = shirrassa_100
+        liege = k_anequina
+    }
+    3375.4.9 = { holder = shirrassa_101 }
+    3405.1.16 = { holder = shirrassa_102 } #Awful guy
+    3409.1.1 = { holder = oviit_101 } #Former vassal becomes duke
+    3426.1.1 = { holder = oviit_102 }
+    3443.1.1 = { holder = oviit_103 }
+    3472.1.1 = { holder = oviit_104 }
+}
+c_areztzx_vale = {
+    3305.1.1 = { holder = furia_002 }
+    3318.1.1 = { holder = furia_003 }
+    3340.1.1 = { holder = furia_004 }
+    3356.1.1 = { 
+        holder = abitarnian_100
+        liege = d_rim_valley 
+    }
+    3365.1.1 = { holder = abitarnian_101 }
+    3405.1.1 = { holder = abitarnian_102 }
+    3431.1.1 = { holder = abitarnian_103 }
+}
+c_valley_guard = {
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { 
+        holder = shirrassa_99
+        liege = k_anequina
+    }
+    3330.1.1 = { holder = shirrassa_100 }
+    3375.4.9 = { holder = shirrassa_101 }
+    3405.1.16 = { holder = shirrassa_102 }
+    3409.1.1 = { holder = oviit_101 }
+    3426.1.1 = { holder = oviit_102 }
+    3443.1.1 = { holder = oviit_103 }
+    3472.1.1 = { holder = oviit_104 }
+}
+c_darkhor = {
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = shirrassa_100 }
+    3354.7.11 = { holder = pardus_100 } #Conquered a bit later by Camilla
+    3364.10.28 = { holder = pardus_102 }
+    3368.1.1 = { 
+        holder = oviit_100 #Former legionnaire, granted for his help against Rimmenese
+        liege = k_anequina
+    }
+    3390.1.1 = { holder = oviit_101 }
+    3426.1.1 = { holder = oviit_102 }
+    3443.1.1 = { holder = oviit_103 }
+    3472.1.1 = { holder = oviit_104 }
+}
+
+c_argolis = {
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 } #Kept by Brae
+    3369.1.25 = { holder = anequina_101 }
+}
+
+#Ro'jodirr
+d_ro_jodirr = {
+    3353.6.18 = { holder = anequina_100 }
+    3369.1.25 = { holder = anequina_101 }
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { holder = anequina_105 }
+}
+c_ro_jodirr = {
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 } #Kept by Brae
+    3364.1.1 = {
+        holder = zafun_100 #Akaviri refugees
+        liege = k_anequina
+    }
+    3382.1.1 = { holder = zafun_101 }
+    3413.1.1 = { holder = zafun_102 }
+    3445.1.1 = { holder = zafun_103 }
+}
+c_kerur = {
+    3256.5.9 = { holder = anequina_98 }
+    3304.1.16 = { holder = anequina_99 }
+    3341.7.20 = { holder = anequina_100 } #Kept by Brae
+    3369.1.25 = { holder = anequina_101 }
+    3398.4.28 = { holder = anequina_102 }
+    3430.9.17 = { holder = anequina_103b }
+    3437.12.19 = { holder = anequina_103 }
+    3454.1.29 = { holder = anequina_104 }
+    3475.6.27 = { holder = anequina_105 }
+}
+
+#Meir Lynmount
+d_lynmount = {
+    3133.1.6 = { holder = lynmount_92 } #Savlian I, first Duke of the Rim-Men Cyrodiilic [Rimmenese in EK2]
+    3160.2.26 = { holder = lynmount_93 } #Alessandra I 'the Enchantress'
+    3199.7.28 = { holder = lynmount_95 } #Zeno I 'the Insane'
+    3218.5.2 = { holder = lynmount_96 } #Zeno II initially regent for his insane father but then gets crowned in this year
+    3228.7.18 = { holder = lynmount_96b } #Savlian II deposes his brother
+    3261.9.18 = { holder = lynmount_97 } #Camilla I 'the Magnificient'
+    3276.4.30 = { holder = lynmount_98 } #Claudia I 'the Grim'
+    3313.9.8 = { #Duke of lynmount, loyal to khajiit
+        holder = lynmount_99
+        liege = k_rimmen 
+    }
+    3340.5.19 = { holder = lynmount_100 }
+    3353.1.17 = { holder = pardus_100 } #Coup by Camilla
+    3364.10.28 = { holder = pardus_102 }
+    3365.3.17 = { holder = lynmount_100 } #Old dukes manage to proclaim themselves dukes again after Camilla dies
+    #Khajiit let Rimmenese keep it, only place where they stay majority
+    3392.11.10 = { holder = lynmount_101 }
+    3417.2.12 = { holder = lynmount_102 }
+    3430.11.6 = { holder = lynmount_103 }
+    3473.1.1 = { holder = lynmonut_104 }
+    #Inherited by akaviri relatives after Knahaten
+    3487.1.1 = { holder = drassi_105 }
+    3499.1.1 = { holder = drassi_106 }
+}
+c_lynmount = {
+    3360.1.1 = { change_development_level = 6 }
+    3133.1.6 = { holder = lynmount_92 } #Savlian I, first Duke of the Rim-Men Cyrodiilic [Rimmenese in EK2]
+    3160.2.26 = { holder = lynmount_93 } #Alessandra I 'the Enchantress'
+    3199.7.28 = { holder = lynmount_95 } #Zeno I 'the Insane'
+    3218.5.2 = { holder = lynmount_96 } #Zeno II initially regent for his insane father but then gets crowned in this year
+    3228.7.18 = { holder = lynmount_96b } #Savlian II deposes his brother
+    3261.9.18 = { holder = lynmount_97 } #Camilla I 'the Magnificient'
+    3276.4.30 = { holder = lynmount_98 } #Claudia I 'the Grim'
+    3313.9.8 = { holder = lynmount_99 }
+    3340.5.19 = { holder = lynmount_100 }
+    3353.1.17 = { holder = pardus_100 } #Coup by Camilla
+    3364.10.28 = { holder = pardus_102 }
+    3365.3.17 = { holder = lynmount_100 } #Old dukes manage to proclaim themselves dukes again after Camilla dies
+    3392.11.10 = { holder = lynmount_101 }
+    3417.2.12 = { holder = lynmount_102 }
+    3430.11.6 = { holder = lynmount_103 }
+    3473.1.1 = { holder = lynmonut_104 }
+    #Inherited by akaviri relatives after Knahaten
+    3487.1.1 = { holder = drassi_105 }
+    3499.1.1 = { holder = drassi_106 }
+}
+c_catgate = {
+    3313.9.8 = { holder = lynmount_99 }
+    3340.5.19 = { holder = lynmount_100 }
+    3353.1.17 = { liege = k_rimmen } #Coup by Camilla
+    3392.11.10 = { holder = lynmount_101 }
+    3417.2.12 = { holder = lynmount_102 }
+    3430.11.6 = { holder = lynmount_103 }
+    3473.1.1 = { holder = lynmonut_104 }
+    #Inherited by akaviri relatives after Knahaten
+    3487.1.1 = { holder = drassi_105 }
+    3499.1.1 = { holder = drassi_106 }
+}
+
+#Orcrest
+#k_orcrest Never existed as "kingdom"
+
+d_orcrest = {
+    2251.1.1 = { holder = orcrest_thrassian }
+    3196.1.1 = { holder = orcrest_99 }
+    3221.1.1 = { holder = orcrest_100 }
+    3248.1.1 = { holder = rasiniit_97 } #Tribal rebels
+    3256.1.1 = { liege = e_elsweyr } #Join Mane
+    3276.1.1 = { holder = rasiniit_98 }
+    3320.1.1 = { holder = rasiniit_99 }
+    3357.1.1 = { #Mane loses Ne Quin-al and is unable to protect Orcrest from raids
+        holder = rasiniit_100
+        liege = 0 
+    }
+    3387.1.1 = { holder = rasiniit_101 }
+    3414.1.1 = { holder = rasiniit_102 }
+    3417.1.1 = { holder = rasiniit_101b }
+    3431.1.1 = { holder = rasiniit_104b }
+    3443.1.1 = { holder = rasiniit_105 }
+    3470.1.1 = { liege = e_elsweyr } #Submit to Mane
+    3475.1.1 = { holder = rasiniit_106 }
+    3488.1.1 = { holder = rasiniit_107b }
+    3490.1.1 = { holder = 0 }
+}
+
+c_orcrest = {
+    3360.1.1 = { change_development_level = 11 }
+    2250.1.1 = { holder = orcrest_thrassian }
+    3196.1.1 = { holder = orcrest_99 }
+    3221.1.1 = { holder = orcrest_100 }
+    3248.1.1 = { holder = rasiniit_97 }
+    3276.1.1 = { holder = rasiniit_98 }
+    3320.1.1 = { holder = rasiniit_99 }
+    3357.1.1 = { holder = rasiniit_100 }
+    3387.1.1 = { holder = rasiniit_101 }
+    3414.1.1 = { holder = rasiniit_102 }
+    3417.1.1 = { holder = rasiniit_101b }
+    3431.1.1 = { holder = rasiniit_104b }
+    3443.1.1 = { holder = rasiniit_105 }
+    3475.1.1 = { holder = rasiniit_106 }
+    3488.1.1 = { holder = rasiniit_107b }
+    3490.1.1 = { holder = zanai_001 }
+}
+
+c_weeping_scar = {
+    3360.1.1 = { change_development_level = 3 }
+	3334.1.1 = { holder = shortclaw_99 }
+	3330.1.1 = { liege = d_orcrest }
+    3351.1.1 = { holder = shortclaw_100 }
+    3380.1.1 = { holder = rasiniit_100 } #Orcrest seize it
+    3396.1.1 = { holder = rasiniit_101 }
+    3414.1.1 = { holder = rasiniit_102 }
+    3417.1.1 = { holder = rasiniit_101b }
+    3431.1.1 = { holder = rasiniit_104b }
+    3443.1.1 = { holder = rasiniit_105 }
+    3475.1.1 = { holder = rasiniit_106 }
+    3488.1.1 = { holder = rasiniit_107b }
+	3490.1.1 = { holder = zalviit_001 }
+}
+
+c_the_tangle = {
+    3360.1.1 = { change_development_level = 4 }
+	3334.1.1 = { holder = shortclaw_99 }
+	3330.1.1 = { liege = d_orcrest }
+    3351.1.1 = { holder = shortclaw_101 }
+    3368.1.1 = { liege = 0 } #Manage to break away during succession of new ruler
+    3380.1.1 = { holder = rasiniit_100 } #Orcrest seize it
+    3387.1.1 = { holder = rasiniit_101 }
+    3414.1.1 = { holder = rasiniit_102 }
+    3417.1.1 = { holder = rasiniit_101b }
+    3431.1.1 = { holder = rasiniit_104b }
+    3436.1.1 = { #Granted to a cousin
+        holder = rasiniit_103
+        liege = d_orcrest 
+    } 
+	3490.1.1 = { holder = sharpclaw_001 }
+}
+
+c_meryvale = {
+    3360.1.1 = { change_development_level = 6 }
+    3350.1.1 = { holder = merryvale2_001 }
+    3365.1.1 = { holder = merryvale_001 }
+    3387.1.1 = { holder = merryvale2_001 }
+    3400.1.1 = { holder = merryvale_002 }
+    3420.1.1 = { holder = merryvale2_003 }
+    3432.1.1 = { holder = merryvale_003 }
+    3440.1.1 = { holder = merryvale_004 }
+    3455.1.1 = { liege = d_orcrest }
+    3468.1.1 = { holder = merryvale_005 }
+    3486.1.1 = { 
+        holder = merryvale_006
+        liege = e_elsweyr #Orcrest falls apart, but Merryvale is still under Mane 
+    }
+}
+
+c_greenval = {
+    3360.1.1 = { change_development_level = 3 }
+    3345.1.1 = { holder = stonechewer_001 } #Goblins, they eventually die out from Knahaten flu
+    3370.5.15 = { holder = stonechewer_khajiit_001 } #Bingus
+    3400.3.1 = { holder = stonechewer_002 }
+    3415.1.1 = { holder = stonechewer_003 }
+    3425.1.1 = { holder = stonechewer_004 }
+    3440.1.1 = { holder = stonechewer_005 } #Last goblin rueler, dies from Knahaten Flu
+	3491.1.1 = { holder = ronai_100 }
+}
+
+c_tenmari_pass = {
+    3360.1.1 = { change_development_level = 4 }
+    3344.1.1 = { holder = tenmar_pass_99 } #Two Moons monk
+    3356.6.7 = { holder = tenmar_pass_001 } #Many Paths Monk
+    3383.6.1 = { holder = tenmar_pass_002 }
+    3415.8.10  = { holder = tenmar_pass_003 }
+    3416.6.8  = { holder = rasiniit_102 }  #Held by Orcrest ruler for few months
+    3416.10.8  = { #granted to zealous Two Moons monk
+        holder = tenmar_pass_004
+        liege = d_orcrest 
+    }
+    3451.11.20 = { holder = tenmar_pass_005 }
+    3479.2.23 = { holder = tenmar_pass_006 }
+    3490.4.15 = { 
+        holder = tenmar_pass_007
+        liege = e_elsweyr #Orcrest falls apart, but Tenmar Pass is still under Mane  
+    }
+}
+
+c_badland = {
+    3360.1.1 = { change_development_level = 2 }
+    3248.1.1 = { holder = rasiniit_97 }
+    3276.1.1 = { holder = rasiniit_98 }
+    3320.1.1 = { holder = rasiniit_99 }
+    3353.1.1 = { holder = badland_100 } #Conquered after Mane loses Ne Quin-al
+    3364.10.20 = { holder = badland_101 }
+    3367.1.1 = { 
+        holder = badland_101b
+        liege = d_orcrest #Joins Orcrest to not die 
+    }
+    3390.1.1 = { holder = badland_102 }
+    3408.1.1 = { holder = badland_103 }
+    3432.1.1 = { holder = badland_104 }
+    3469.1.1 = { holder = badland_105 }
+    #EK History ToDo: Killed by colovians or flu
+	3490.1.1 = { holder = rotblood_100 }
+}
+
+##Anequina
+d_anequina = {
+    -570.1.1 = { holder = nequinal_001 }
+    447.1.1 = { holder = anequina_darloc_brae }
+    2209.1.1 = { holder = anequina_thrass_1 }
+    2237.8.14 = { holder = anequina_thrass_2b }
+    2237.8.28 = { holder = anequina_thrass_2 }
+    2289.11.9 = { holder = anequina_thrass_3 }
+    2302.5.22 = { holder = anequina_thrass_4 }
+    #Late 1E
+    2654.1.1 = { holder =  anequina_78 }
+    2672.2.6 = { holder = anequina_79 }
+    2704.4.13 = { holder = anequina_80 }
+    2710.6.8 = { holder = anequina_80b }
+    2724.9.20 = { holder = anequina_81 }
+    2741.7.4 = { holder = anequina_81b }
+    2749.11.25 = { holder = anequina_82 }
+    2788.3.5 = { holder = anequina_83 }
+    2814.1.18 = { holder = anequina_84 }
+    2855.5.16 = { holder = anequina_84b }
+    2863.3.5 = { holder = anequina_85 }
+    2907.8.9 = { holder = anequina_86 }
+    #2E
+    2926.12.8 = { holder = anequina_86b }
+    2947.3.18 = { holder = anequina_87 }
+    2983.1.21 = { holder = anequina_88 }
+    3013.5.12 = { holder = anequina_89 }
+    3041.2.10 = { holder = anequina_90 }
+    3067.5.8 = { holder = anequina_90b }
+    3094.4.11 = { holder = anequina_90c }
+    3101.12.23 = { holder = anequina_91 }
+    3128.3.22 = { holder = anequina_92 }
+    3161.3.7 = { holder = anequina_93 }
+    3184.1.26 = { holder = anequina_94 }
+    3213.3.15 = { holder = anequina_95 }
+    3226.1.12 = { holder = anequina_96 }
+    #After collapse of Confederacy
+    3246.10.20 = { holder = cicatrice_96 } #Tribal rebellion
+    3267.1.1 = { #Theocracy appointed by Mane
+        holder = nequinal_theocracy_001
+        liege = e_elsweyr 
+    }
+    3294.1.1 = { holder = nequinal_theocracy_002 }
+    3316.1.1 = { holder = nequinal_theocracy_003 }
+    3347.1.1 = { holder = nequinal_theocracy_004 }
+    3351.1.1 = { #Tribals conquer Ne Quin-al, big blow to Mane's authority in Anequina
+        holder = khabus_100
+        liege = 0 
+    }
+    3368.1.1 = { holder = khabus_101 }
+    3399.1.1 = { holder = khabus_102 }
+    3405.1.18 = { holder = 0 } #Falls apart
+    3445.1.1 = { holder = solkar_100 } #Unified by succesful warlord
+    3471.1.1 = { 
+        holder = nequinal_theocracy_005
+        liege = e_elsweyr 
+    }
+    3489.1.1 = { holder = 0 } #Knahaten hits hard
+}
+
+c_anequina = {
+    -570.1.1 = { holder = nequinal_001 }
+    447.1.1 = { holder = anequina_darloc_brae }
+    2209.1.1 = { holder = anequina_thrass_1 }
+    2237.8.14 = { holder = anequina_thrass_2b }
+    2237.8.28 = { holder = anequina_thrass_2 }
+    2289.11.9 = { holder = anequina_thrass_3 }
+    2302.5.22 = { holder = anequina_thrass_4 }
+    #Late 1E
+    2654.1.1 = { holder =  anequina_78 }
+    2672.2.6 = { holder = anequina_79 }
+    2704.4.13 = { holder = anequina_80 }
+    2710.6.8 = { holder = anequina_80b }
+    2724.9.20 = { holder = anequina_81 }
+    2741.7.4 = { holder = anequina_81b }
+    2749.11.25 = { holder = anequina_82 }
+    2788.3.5 = { holder = anequina_83 }
+    2814.1.18 = { holder = anequina_84 }
+    2855.5.16 = { holder = anequina_84b }
+    2863.3.5 = { holder = anequina_85 }
+    2907.8.9 = { holder = anequina_86 }
+    #2E
+    2926.12.8 = { holder = anequina_86b }
+    2947.3.18 = { holder = anequina_87 }
+    2983.1.21 = { holder = anequina_88 }
+    3013.5.12 = { holder = anequina_89 }
+    3041.2.10 = { holder = anequina_90 }
+    3067.5.8 = { holder = anequina_90b }
+    3094.4.11 = { holder = anequina_90c }
+    3101.12.23 = { holder = anequina_91 }
+    3128.3.22 = { holder = anequina_92 }
+    3161.3.7 = { holder = anequina_93 }
+    3184.1.26 = { holder = anequina_94 }
+    3213.3.15 = { holder = anequina_95 }
+    3226.1.12 = { holder = anequina_96 }
+    #After collapse of Confederacy
+    3246.10.20 = { holder = cicatrice_96 }
+    3267.1.1 = { holder = nequinal_theocracy_001 }
+    3294.1.1 = { holder = nequinal_theocracy_002 }
+    3316.1.1 = { holder = nequinal_theocracy_003 }
+    3347.1.1 = { holder = nequinal_theocracy_004 }
+    3351.1.1 = { holder = khabus_100 }
+    3368.1.1 = { holder = khabus_101 }
+    3399.1.1 = { holder = khabus_102 }
+    3405.1.18 = { holder = nequinal_rando_001 }
+    3414.1.1 =  { holder = khabus_103 }
+    3429.1.1 =  { holder = nequinal_rando_002 }
+    3438.1.1 = { holder = khabus_104 }
+    3445.1.1 = { holder = solkar_100 }
+    3471.1.1 = { holder = nequinal_theocracy_005 }
+}
+
+c_sunspire = {
+    3360.1.1 = { change_development_level = 6 }
+    220.1.1 = { holder = sunspire_ancient }
+    3321.1.1 = { holder = sunspire_001 }
+    3330.1.1 = { liege = d_anequina }
+    3368.12.1 = { holder = sunspire_002 }
+    3400.5.15 = { holder = sunspire_003 }
+    3435.8.19 = { holder = sunspire_004 }
+    3458.1.23 = { holder = sunspire_005 }
+    3476.4.9 = { holder = sunspire_006 }
+}
+
+c_cicatrice = {
+    3360.1.1 = { change_development_level = 4 }
+    3241.1.1 = { holder = cicatrice_96 }
+    3277.1.1 = { holder = cicatrice_97 }
+    3294.1.1 = { holder = cicatrice_98 }
+    3322.1.1 = { holder = cicatrice_99 }
+    3353.1.1 = { holder = cicatrice_100 }
+    3364.1.1 = { holder = cicatrice_101 }
+    3376.1.1 = { holder = cicatrice_102 }
+    3412.1.1 = { holder = cicatrice_103 }
+    3459.1.1 = { holder = cicatrice_104 }
+    #HistoryToDo ESO:in ruins, ruled by nereid
+    3491.1.1 = { #Local warlord takes over
+        holder = kirabi_100
+        liege = 0 
+    }
+}
+
+c_darkpool = {
+    3360.1.1 = { change_development_level = 4 }
+    3358.1.1 = { holder = darkpool_001 }
+    3367.1.1 = { holder = darkpool_002 }
+    3393.1.1 = { holder = darkpool_003 }
+    3438.1.1 = { holder = darkpool_004 }
+    3446.1.1 = { liege = d_anequina } #Join Ne Quin-al
+    3484.1.1 = { holder = darkpool_005 }
+}
+
+c_moongrave_fane = {
+    3360.1.1 = { change_development_level = 4 }
+    3241.1.1 = { holder = hollowfang_001 }
+	3330.1.1 = { liege = d_anequina }
+    3359.1.1 = { effect = { make_county_crypto_religionists_effect = { FAITH = faith:blood_cat }}}
+}
+
+c_helune = {
+    3272.1.1 = { 
+        holder = helune_98
+        liege = e_elsweyr 
+    }
+    3299.1.1 = { holder = helune_99 }
+    3342.1.1 = { holder = helune_100 }
+    3364.1.1 = { holder = helune_101 }
+    3395.1.1 = { holder = helune_102 }
+    3416.1.1 = { holder = helune_103 }
+    3424.1.1 = { holder = verqara_103b } #Seized by Verkarth warlord and relative
+    3443.1.1 = { holder = verqara_103b1 }
+    3447.7.22 = { holder = solkar_100 } #Conquered by Ne Quin-al warlord
+    3459.1.1 = { #Conquered by Mane
+        holder = chasegrove_104
+        liege = d_xylo 
+    }
+    3491.1.1 = { holder = chasegrove_105 }
+}
+
+k_meirvale = {
+    #Real kingdom, self-destructed after Thrassian Plague
+    2210.1.1 = { holder = meirvale_ancient_001 }
+    2220.1.1 = { holder = meirvale_ancient_002 }
+    2235.1.1 = { holder = 0 }
+    3378.1.1 = { 
+        holder = apana_104
+        government = tribal_government 
+    }
+    3494.1.1 = { holder = 0 }
+}
+
+d_meirvale = {
+    2210.1.1 = { holder = meirvale_ancient_001 }
+    2220.1.1 = { holder = meirvale_ancient_002 }
+    2235.1.1 = { holder = 0 }
+    3298.1.1 = { holder = nahyima_001 }
+    3316.1.1 = { holder = 0 }
+    3347.1.1 = { 
+        holder = stitches_001
+        government = republic_government 
+    }
+    3378.1.1 = { holder = apana_104 }
+    3494.1.1 = { holder = stitches_dasalzo }
+    3501.1.1 = { holder = stitches_khasda }
+    3508.1.1 = { holder = stitches_tasnasi }
+}
+
+c_meirvale = {
+    3360.1.1 = { change_development_level = 6 }
+    2210.1.1 = { holder = meirvale_ancient_001 }
+    2220.1.1 = { holder = meirvale_ancient_002 }
+    3298.1.1 = { holder = nahyima_001 }
+    3347.1.1 = { holder = stitches_001 }
+    3378.1.1 = { holder = apana_104 }
+    3494.1.1 = { holder = stitches_dasalzo } #Dashing Dasalzo
+    3501.1.1 = { holder = stitches_khasda } #Khasda, kills Dasalzo
+    3508.1.1 = { holder = stitches_tasnasi } #Tasnasi banishes Khasda
+}
+
+b_dov_vahl_shrine = {
+	3360.1.1 = { holder = dov_vhal_001 }
+}
+
+c_predator_mesa = {
+    3360.1.1 = { change_development_level = 2 }
+    3340.1.1 = { holder = predator_mesa_99 }
+    3351.1.1 = { holder = hammuhan_100 }
+    3378.1.1 = { holder = apana_104 }
+    3494.1.1 = { holder = zahalar_001 }
+}
+
+b_gerra = {
+    3300.1.1 = { holder = apana_100 } #Not removing this, but game doesn't keep track of barony histories
+    3368.1.1 = { holder = hammuhan_100 }
+}
+
+c_tahuda = {
+    3360.1.1 = { change_development_level = 3 }
+    3320.1.1 = { holder = tahuda_001 }
+    3354.1.1 = { holder = tahuda_002 }
+    3367.1.1 = { holder = tahuda_004 }
+    3380.1.1 = { holder = apana_104 }
+}
+
+c_the_prowl = {
+    3360.1.1 = { change_development_level = 3 }
+    3312.1.1 = { holder = aldiin_100 }
+    3383.1.1 = { holder = aldiin_101 }
+    3398.1.1 = { holder = aldiin_102 }
+    3439.1.1 = { holder = aldiin_103 }
+    3456.1.1 = { holder = aldiin_104 }
+    3487.1.1 = { holder = aldiin_105 }
+}
+
+##Dune
+k_dune = {
+    #Never existed as "kingdom"
+    3360.1.1 = { change_development_level = 4 }
+    #As the only part of Anequina still very loyal to the Mane, Dune is granted more privileges
+    3353.5.11 = { 
+        holder = shabu_100
+        liege = e_elsweyr 
+    }
+    3368.3.21 = { holder = shabu_101 }
+    3391.5.12 = { holder = shabu_102 }
+    3415.1.1 = { holder = shabu_103 }
+    3436.11.5 = { holder = shabu_104 }
+    3439.6.8 = { holder = shabu_103c }
+    3441.11.5 = { holder = shabu_105 }
+    3446.10.8 = { holder = shabu_106 }
+    3448.1.1 = { holder = verqara_104 } #Verkarth win war
+    3473.1.16 = { holder = verqara_105 }
+    3483.1.1 = { holder = varlozwe_104 } #Verkarth die from Flu, Varlozwe inherit
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+#Dune
+d_dune = {
+    3261.6.4 = { holder = shabu_98 }
+    3303.7.22 = { holder = shabu_99c }
+    3311.11.12 = { holder = shabu_99 }
+    3327.2.6 = { holder = shabu_100 }
+    3368.3.21 = { holder = shabu_101 }
+    3391.5.12 = { holder = shabu_102 }
+    3415.1.1 = { holder = shabu_103 }
+    3436.11.5 = { holder = shabu_104 }
+    3439.6.8 = { holder = shabu_103c }
+    3441.11.5 = { holder = shabu_105 }
+    3446.10.8 = { holder = shabu_106 }
+    3448.1.1 = { holder = verqara_104 } #Verkarth win war
+    3473.1.16 = { holder = verqara_105 }
+    3483.1.1 = { holder = varlozwe_104 }
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+c_dune = {
+    3360.1.1 = { change_development_level = 11 }
+    3208.1.1 = { holder = shabu_96 } #Clanmother of Dune
+    3261.6.4 = { holder = shabu_98 }
+    3303.7.22 = { holder = shabu_99c }
+    3311.11.12 = { holder = shabu_99 }
+    3327.2.6 = { holder = shabu_100 }
+    3368.3.21 = { holder = shabu_101 }
+    3391.5.12 = { holder = shabu_102 }
+    3415.1.1 = { holder = shabu_103 }
+    3436.11.5 = { holder = shabu_104 }
+    3439.6.8 = { holder = shabu_103c }
+    3441.11.5 = { holder = shabu_105 }
+    3446.10.8 = { holder = shabu_106 }
+    3448.1.1 = { holder = verqara_104 } #Verkarth win war
+    3473.1.16 = { holder = verqara_105 }
+    3483.1.1 = { holder = varlozwe_104 }
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+c_dawnshadow = {
+    3238.1.1 = { holder = redrose_98 }
+    3290.1.1 = { holder = redrose_dune_99 }
+    3315.1.1 = { holder = redrose_dune_100 }
+    3335.1.1 = { holder = shabu_100 }
+    3356.1.1 = { #Granted to a bastard of the king
+        holder = bago_001
+        liege = k_dune 
+    }
+    3394.1.1 = { holder = bago_002 }
+    3421.1.1 = { holder = bago_003 }
+    #History ToDo: ruled by a Bago branch, main branch rules Rawl'kha
+}
+
+c_srenja = { #Held by kings of Dune
+    3208.1.1 = { holder = shabu_96 } #Clanmother of Dune
+    3261.6.4 = { holder = shabu_98 }
+    3303.7.22 = { holder = shabu_99c }
+    3311.11.12 = { holder = shabu_99 }
+    3327.2.6 = { holder = shabu_100 }
+    3368.3.21 = { holder = shabu_101 }
+    3391.5.12 = { holder = shabu_102 }
+    3415.1.1 = { holder = shabu_103 }
+    3436.11.5 = { holder = shabu_104 }
+    3439.6.8 = { holder = shabu_103c }
+    3441.11.5 = { holder = shabu_105 }
+    3446.10.8 = { holder = shabu_106 }
+    3448.1.1 = { holder = verqara_104 } #Verkarth win war
+    3473.1.16 = { holder = verqara_105 }
+    3483.1.1 = { holder = varlozwe_104 }
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+c_windscar = {
+    3314.1.1 = { holder = hadran_001 }
+    3445.1.1 = { holder = hadran_002 }
+}
+
+#Var'lozwe
+d_varlozwe = {
+    3360.1.1 = { change_development_level = 3 }
+    3252.1.1 = { holder = varlozwe_98 }
+    3300.1.1 = { holder = varlozwe_99 }
+    3342.1.1 = { holder = varlozwe_100 }
+    3354.1.1 = { liege = k_dune }
+    3376.4.14 = { holder = varlozwe_101 }
+    3432.4.26 = { holder = varlozwe_102 }
+    3449.4.1 = { holder = varlozwe_103 }
+    3470.1.1 = { holder = varlozwe_104 }
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+c_varlozwe = {
+    3252.1.1 = { holder = varlozwe_98 }
+    3300.1.1 = { holder = varlozwe_99 }
+    3343.1.1 = { holder = varlozwe_100 }
+    3376.4.14 = { holder = varlozwe_101 }
+    3432.4.26 = { holder = varlozwe_102 }
+    3449.4.1 = { holder = varlozwe_103 }
+    3470.1.1 = { holder = varlozwe_104 }
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+c_dajodirr = {
+    3252.1.1 = { holder = varlozwe_98 }
+    3300.1.1 = { holder = varlozwe_99 }
+    3343.1.1 = { holder = varlozwe_100 }
+    3376.4.14 = { holder = varlozwe_101 }
+    3432.4.26 = { holder = varlozwe_102 }
+    3449.4.1 = { holder = varlozwe_103 }
+    3470.1.1 = { holder = varlozwe_104 }
+    3510.1.1 = { holder = varlozwe_105 }
+}
+
+c_masdorn = {
+    3360.1.1 = { change_development_level = 3 }
+    3299.1.1 = { holder = mahma_98 }
+    3322.1.1 = { holder = mahma_99 }
+    3358.1.1 = {
+        holder = mahma_100
+        liege = d_varlozwe
+    }
+    3370.1.1 = { holder = mahma_101 }
+    3421.1.1 = { holder = mahma_102 }
+    3450.1.1 = { holder = mahma_103 }
+    3477.1.1 = { holder = mahma_104 }
+    3488.1.1 = { holder = mahma_104b }
+    3489.1.1 = { 
+        holder = mathne_105
+        liege = k_dune 
+    }
+}
+
+c_cathay = {
+    3360.1.1 = { change_development_level = 3 }
+    3351.1.1 = { holder = cathay_100 }
+    3396.1.1 = { holder = cathay_101 }
+    3400.1.1 = { liege = d_verkaht }
+    3423.1.1 = { holder = cathay_103 }
+    3491.1.1 = { #Local warlord takes over
+        holder = kirabi_100
+        liege = 0 
+    }
+}
+
+c_daryaj = {
+    3360.1.1 = { change_development_level = 3 }
+    3351.1.1 = { holder = cathay_100 }
+    3396.1.1 = { holder = cathay_101 }
+    3423.1.1 = { holder = cathay_103 }
+}
+
+#Verkaht
+k_verkaht = {
+    2258.1.1 = { holder = verkarth_ancient_100 }
+    2287.1.1 = { holder = 0 }
+}
+d_verkaht = {
+    2258.1.1 = { holder = verkarth_ancient_100 }
+    #Tribal chiefdom, survive rebellion intact
+    3237.1.1 = { 
+        holder = verqara_97
+        liege = e_anequina 
+    }
+    3279.8.30 = { holder = verqara_tm_100 }
+    3294.4.13 = { holder = verqara_tm_101 }
+    3309.1.1 = { holder = verqara_tm_102 }
+    3348.1.1 = { holder = verqara_tm_103 }
+    3352.1.1 = { #Conquered while Mane is recovering from loss of Ne Quin-al
+        holder = verqara_100
+        liege = 0  
+    }
+    3362.1.1 = { holder = verqara_101 }
+    3373.1.1 = { liege = k_dune } #Convert to Two Moons and join Dune
+    3392.1.1 = { holder = verqara_102 }
+    3418.1.1 = { holder = verqara_103 }
+    3441.7.28 = { holder = verqara_104 }
+    3473.1.16 = { holder = verqara_105 }
+    3491.1.1 = { #Decimated by Knahaten
+        holder = 0 
+    }
+}
+
+c_verkaht = {
+    3360.1.1 = { change_development_level = 9 }
+    2258.1.1 = { holder = verkarth_ancient_100 }
+    3237.1.1 = { holder = verqara_97 }
+    3279.8.30 = { holder = verqara_tm_100 }
+    3294.4.13 = { holder = verqara_tm_101 }
+    3309.1.1 = { holder = verqara_tm_102 }
+    3348.1.1 = { holder = verqara_tm_103 }
+    3352.1.1 = { holder = verqara_100 } #Conquered while Mane is recovering from loss of Ne Quin-al
+    3362.1.1 = { holder = verqara_101 }
+    3392.1.1 = { holder = verqara_102 }
+    3418.1.1 = { holder = verqara_103 }
+    3441.7.28 = { holder = verqara_104 }
+    3473.1.16 = { holder = verqara_105 }
+    3491.1.1 = { 
+        holder = solvandi_100
+        liege = 0 
+    }
+    3495.1.1 = { liege = k_dune } #Convinced to join Mane
+}
+
+c_mathne = {
+    3360.1.1 = { change_development_level = 3 }
+    3280.1.1 = { holder = mathne_98 }
+    3330.1.1 = { holder = mathne_99 }
+    3352.1.1 = { 
+        holder = mathne_100
+        liege = d_verkaht 
+    }
+    3363.1.1 = { holder = mathne_101 }
+    3390.1.1 = { holder = mathne_102 }
+    3425.1.1 = { holder = mathne_103 }
+    3462.1.1 = { holder = mathne_104 }
+    3489.1.1 = { 
+        holder = mathne_105
+        liege = k_dune 
+    }
+}
+
+c_do_rajiin = {
+    3360.1.1 = { change_development_level = 3 }
+    3237.1.1 = { holder = verqara_97 }
+    3279.8.30 = { holder = verqara_tm_100 }
+    3294.4.13 = { holder = verqara_tm_101 }
+    3309.1.1 = { holder = verqara_tm_102 }
+    3348.1.1 = { holder = verqara_tm_103 }
+    3352.1.1 = { holder = verqara_100 } #Conquered while Mane is recovering from loss of Ne Quin-al
+    3362.1.1 = { holder = verqara_101 }
+    3392.1.1 = { holder = verqara_102 }
+    3418.1.1 = { holder = verqara_103 }
+    3441.7.28 = { holder = verqara_104 }
+    3473.1.16 = { holder = verqara_105 }
+    3491.1.1 = { 
+        holder = solvandi_100
+        liege = 0 
+    }
+    3495.1.1 = { liege = k_dune } #Convinced to join Mane
+}
+
+c_durres = {
+    3345.1.1 = { holder = durres_100 }
+    3365.1.1 = { liege = d_verkaht }
+    3381.11.11 = { holder = durres_101 }
+    3426.1.1 = { holder = durres_102 }
+    3433.1.1 = { holder = durres_102b }
+    3441.1.1 = { holder = durres_103 }
+    3491.1.1 = { 
+        holder = solvandi_100
+        liege = 0 
+    }
+    3495.1.1 = { liege = k_dune } #Convinced to join Mane
+}
+
+##Riverhold
+k_riverhold = {
+    #Never existed as "kingdom"
+    3360.1.1 = { change_development_level = 4 }
+}
+
+#Riverhold
+d_riverhold = {
+    2872.1.1 = { holder = naghei_001 }
+    3076.1.1 = { holder = raispoor_91 }
+    3104.4.28 = { holder = utori_1 }
+    3119.7.12 = { holder = utori_2 }
+    3124.4.3 = { holder = raispoor_92 }
+    3136.1.13 = { holder = raispoor_93 }
+    3162.4.7 = { holder = raispoor_94 }
+    3196.10.13 = { holder = raispoor_95 }
+    3205.2.15 = { holder = raispoor_96 }
+    3239.12.24 = { holder = raispoor_97 }
+    3266.11.17 = { holder = raispoor_98 }
+    3310.4.10 = { holder = raispoor_99 }
+    3334.1.1 = { holder = raispoor_100b }
+    3346.1.1 = { holder = raispoor_100 }
+    3367.5.8 = { holder = raispoor_101 }
+    3400.11.9 = { holder = raispoor_102 }
+    3423.2.26 = { holder = raispoor_103 }
+    3425.3.12 = { holder = raispoor_102b }
+    3431.8.28 = { holder = raispoor_104 }
+    3453.6.18 = { holder = raispoor_105 }
+    3462.6.6 = { holder = raispoor_106 }
+    3464.7.8 = {
+        holder = raispoor_107
+        liege = e_elsweyr #Join Mane
+    }
+    3468.1.17 = { holder = kingswalk_103 }
+    3479.1.1 = { holder = kingswalk_104 }
+    3482.1.1 = { holder = 0 }
+    #History ToDo: Colovian invasion (one-two colovian dukes???)
+    3489.1.1 = {
+        holder = yushrassa_105b
+        liege = e_elsweyr 
+    }
+    3498.1.1 = { holder = tharn1_102 } #Euraxia takes Riverhold
+    #History ToDo ESO: Riverhold is taken by Khajiit between base game and Elsweyr dlc
+}
+
+c_riverhold = {
+    3360.1.1 = { change_development_level = 11 }
+    2872.1.1 = { holder = naghei_001 }
+    3076.1.1 = { holder = raispoor_91 }
+    3104.4.28 = { holder = utori_1 }
+    3119.7.12 = { holder = utori_2 }
+    3124.4.3 = { holder = raispoor_92 }
+    3136.1.13 = { holder = raispoor_93 }
+    3162.4.7 = { holder = raispoor_94 }
+    3196.10.13 = { holder = raispoor_95 }
+    3205.2.15 = { holder = raispoor_96 }
+    3239.12.24 = { holder = raispoor_97 }
+    3266.11.17 = { holder = raispoor_98 }
+    3310.4.10 = { holder = raispoor_99 }
+    3334.1.1 = { holder = raispoor_100b }
+    3346.1.1 = { holder = raispoor_100 }
+    3367.5.8 = { holder = raispoor_101 }
+    3400.11.9 = { holder = raispoor_102 }
+    3423.2.26 = { holder = raispoor_103 }
+    3425.3.12 = { holder = raispoor_102b }
+    3431.8.28 = { holder = raispoor_104 }
+    3453.6.18 = { holder = raispoor_105 }
+    3462.6.6 = { holder = raispoor_106 }
+    3464.7.8 = { holder = raispoor_107 }
+    3468.1.17 = { holder = kingswalk_103 }
+    3479.1.1 = { holder = kingswalk_104 }
+    3498.1.1 = { holder = tharn1_102 } #Euraxia takes Riverhold
+    #History ToDo ESO: Riverhold is taken by Khajiit between base game and Elsweyr dlc
+}
+
+c_jode_embrace = {
+	3335.1.1 = { liege = d_riverhold }
+    3345.1.1 = { holder = jode_001 }
+    3412.1.1 = { # ESO worldboss
+        holder = utori_6
+        liege = 0 
+    }
+}
+
+c_ashen_scar = {
+    3360.1.1 = { change_development_level = 3 }
+    2460.1.1 = { holder = hidden_moon_001 }
+    3355.1.1 = { holder = ashenscar_001 }
+    3368.1.1 = { liege = d_riverhold }
+    3376.1.1 = { holder = ashenscar_002 }
+    3434.1.1 = { holder = ashenscar_003 }
+    3500.1.1 = { holder = raihir_001 }
+}
+
+c_zirhaasa = {
+    3262.1.1 = { holder = mahmahan_97 }
+    3291.1.1 = { holder = mahmahan_98 }
+    3307.1.1 = { holder = mahmahan_99 }
+    3336.1.1 = { holder = mahmahan_100 }
+    3364.3.4 = { holder = mahmahan_101 }
+    3392.1.1 = { holder = mahmahan_102 }
+    3408.1.1 = { holder = mahmahan_103 }
+}
+
+c_kinrashi = {
+    3334.1.1 = { holder = raispoor_100b }
+    3346.1.1 = { holder = raispoor_100 }
+    3367.5.8 = { holder = raispoor_101 }
+    3400.11.9 = { holder = raispoor_102 }
+    3423.2.26 = { holder = raispoor_103 }
+    3425.3.12 = { holder = raispoor_102b }
+    3431.8.28 = { holder = raispoor_104 }
+    3453.6.18 = { holder = raispoor_105 }
+    3462.6.6 = { holder = raispoor_106 }
+    3464.7.8 = { holder = raispoor_107 }
+    3468.1.17 = { holder = kingswalk_103 }
+    3479.1.1 = { holder = kingswalk_104 }
+}
+
+#Tardorn
+d_tardorn = {
+    3369.1.1 = { holder = redrose_101 } #Unite tribes after Dune gets closer to them
+    3389.1.1 = { holder = redrose_102 }
+    3399.1.1 = { holder = redrose_103 }
+    3408.5.17 = { holder = redrose_105b }
+    3438.1.1 = { holder = redrose_105b1 }
+    3439.1.1 = { holder = redrose_106 }
+    3442.1.1 = { holder = redrose_105b2 }
+}
+
+c_tardorn = {
+    3238.1.1 = { holder = redrose_98_husband } 
+    3290.1.1 = { holder = redrose_99 }
+    3330.1.1 = { holder = redrose_100 }
+    3369.1.1 = { holder = redrose_101 }
+    3389.1.1 = { holder = redrose_102 }
+    3399.1.1 = { holder = redrose_103 }
+    3408.5.17 = { holder = redrose_105b }
+    3438.1.1 = { holder = redrose_105b1 }
+    3439.1.1 = { holder = redrose_106 }
+    3442.1.1 = { holder = redrose_105b2 }
+    #3462 - Dune launches offensive together with Riverhold to conquer Many Paths tribes
+    3464.7.8 = { holder = raispoor_107 } #Held directly by Riverhold
+    3468.1.17 = { holder = kingswalk_103 }
+    3479.1.1 = { holder = kingswalk_104 }
+    3482.1.1 = { holder = yushrassa_105 } #Quickly taken by local chief when colovains invade
+    3488.1.1 = { holder = yushrassa_105b }
+    3497.1.1 = { liege = e_elsweyr } #Still part of Elsweyr after Euraxian conquest
+}
+
+c_tenmori = {
+    3360.1.1 = { change_development_level = 5 }
+    3319.1.1 = { holder = whiterose_100 }
+    3365.8.15 = { holder = whiterose_101 }
+    3369.1.1 = { liege = d_tardorn }
+    3386.6.19 = { holder = whiterose_102 }
+    3402.8.23 = { holder = whiterose_103 }
+    3437.1.1 = { holder = whiterose_104 }
+    3461.1.1 = { liege = k_dune }
+    3469.1.1 = { holder = whiterose_105 }
+    3490.1.1 = { holder = whiterose_106 }
+}
+
+c_seaplace = {
+    3238.1.1 = { holder = redrose_98 }
+    3290.1.1 = { holder = redrose_99 }
+    3330.1.1 = { holder = redrose_100 }
+    3369.1.1 = { holder = redrose_101 }
+    3389.1.1 = { holder = redrose_102 }
+    3399.1.1 = { holder = redrose_103 }
+    3408.5.17 = { holder = redrose_105b }
+    3438.1.1 = { holder = redrose_105b1 }
+    3439.1.1 = { holder = redrose_106 }
+    3442.1.1 = { holder = redrose_105b2 }
+    3464.1.1 = { #Granted to local vassal of Dune
+        holder = yushrassa_104
+        liege = k_dune 
+    }
+    3474.1.1 = { holder = yushrassa_105 }
+    3488.1.1 = { holder = yushrassa_105b }
+    3497.1.1 = { liege = e_elsweyr } #Still part of Elsweyr after Euraxian conquest
+}
+
+c_darglade = {
+    3284.8.24 = { holder = goldrose_99 }
+    3346.9.1 = { holder = goldrose_100 }
+    3367.3.23 = { 
+        holder = goldrose_101
+        liege = k_dune 
+    }
+    3374.7.7 = { holder = goldrose_102 }
+    3409.1.1 = { holder = goldrose_103 }
+    3413.1.1 = { holder = yushrassa_102 }
+    3432.1.1 = { holder = yushrassa_103 }
+    3443.1.1 = { holder = yushrassa_104 }
+    3474.1.1 = { holder = yushrassa_105 }
+    3488.1.1 = { holder = yushrassa_105b }
+    3497.1.1 = { liege = e_elsweyr } #Still part of Elsweyr after Euraxian conquest
+}
+
+c_star_haven = {
+    3360.1.1 = { change_development_level = 4 }
+    3304.1.1 = { holder = starhaven_001 }
+    3367.8.16 = { 
+        holder = starhaven_002
+        liege = k_dune #Join Dune 
+    }
+    3396.9.26 = { holder = starhaven_003 }
+    3423.4.28 = { holder = starhaven_004 }
+    3438.6.7 = { holder = starhaven_005 }
+    3446.12.15 = { liege = d_varlozwe } #Become vassals of closest two moons ruler
+    3476.5.15 = { holder = starhaven_006 }
+}
+
+#Altadoon
+d_altadoon = {
+    3104.4.28 = { holder = utori_1 }
+    3119.7.12 = { holder = utori_2 }
+    3124.4.3 = { holder = utori_2b }
+    3133.7.2 = { holder = raispoor_92 } #Annexed by khajiit
+    3136.1.13 = { holder = raispoor_93 }
+    3162.4.7 = { holder = kingswalk_94 }
+    3208.7.1 = { holder = kingswalk_95 }
+    3231.12.22 = { holder = kingswalk_96 }
+    3266.8.19 = { holder = kingswalk_97 }
+    3307.10.23 = { holder = kingswalk_98 }
+    3319.9.22 = { holder = kingswalk_99 }
+    3339.4.29 = { holder = kingswalk_100b }
+    3352.1.1 = { holder = hopeful_001 }
+    3377.1.1 = { holder = raispoor_101 }
+    3400.11.9 = { holder = raispoor_102 }
+    3423.2.26 = { holder = raispoor_103 }
+    3425.3.12 = { holder = raispoor_102b }
+    3431.8.28 = { holder = raispoor_104 }
+    3453.6.18 = { holder = raispoor_105 }
+    3462.6.6 = { holder = raispoor_106 }
+    3464.7.8 = { holder = raispoor_107 }
+    3468.1.17 = { holder = kingswalk_103 }
+    3479.1.1 = { holder = kingswalk_104 }
+	3500.1.1 = { holder = auriel_1001 } #HistoryToDo ESO:change to AD commander, no point for Ayrenn controlling it directly
+}
+
+c_altadoon = {
+    3360.1.1 = { change_development_level = 6 }
+    3104.4.28 = { holder = utori_1 }
+    3119.7.12 = { holder = utori_2 }
+    3124.4.3 = { holder = utori_2b }
+    3133.7.2 = { holder = raispoor_92 }
+    3136.1.13 = { holder = raispoor_93 }
+    3162.4.7 = { holder = kingswalk_94 }
+    3208.7.1 = { holder = kingswalk_95 }
+    3231.12.22 = { holder = kingswalk_96 }
+    3266.8.19 = { holder = kingswalk_97 }
+    3307.10.23 = { holder = kingswalk_98 }
+    3319.9.22 = { holder = kingswalk_99 }
+    3339.4.29 = { holder = kingswalk_100b }
+    3352.1.1 = { holder = hopeful_001 }
+    3377.1.1 = { liege = d_faregyl }
+    3391.1.1 = { holder = hopeful_002 }
+    3411.1.1 = { holder = hopeful_003 }
+    3430.1.1 = { holder = hopeful_004 }
+}
+
+c_southwatch = {
+    3360.1.1 = { change_development_level = 5 }
+    3136.1.13 = { 
+        holder = raispoor_93
+        liege = d_altadoon 
+    }
+    3162.4.7 = { holder = kingswalk_94 }
+    3208.7.1 = { holder = kingswalk_95 }
+    3231.12.22 = { holder = kingswalk_96 }
+    3266.8.19 = { holder = kingswalk_97 }
+    3307.10.23 = { holder = kingswalk_98 }
+    3319.9.22 = { holder = kingswalk_99 }
+    3339.4.29 = { holder = kingswalk_100b }
+    3352.1.1 = { holder = kingswalk_100 }
+    3368.1.1 = { liege = d_riverhold } #Change sides
+    3392.11.6 = { holder = kingswalk_101 }
+    3423.1.30 = { holder = kingswalk_102b }
+    3441.1.1 = { holder = kingswalk_103 }
+    3479.1.1 = { holder = kingswalk_104 }
+}
+
+c_kings_walk = {
+    3360.1.1 = { change_development_level = 5 }
+    3136.1.13 = { holder = raispoor_93 }
+    3162.4.7 = { holder = kingswalk_94 }
+    3208.7.1 = { holder = kingswalk_95 }
+    3231.12.22 = { holder = kingswalk_96 }
+    3266.8.19 = { holder = kingswalk_97 }
+    3307.10.23 = { holder = kingswalk_98 }
+    3319.9.22 = { holder = kingswalk_99 }
+    3339.4.29 = { holder = kingswalk_100b }
+    3347.1.1 = { holder = kingswalk_100 }
+    3352.1.1 = { holder = hopeful_001 }
+}
