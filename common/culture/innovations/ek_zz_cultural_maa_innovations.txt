@@ -142,12 +142,7 @@ innovation_bloodforged_arms = {
 	icon = @witch_knight
 
 	potential = {
-		OR = {
-			this = culture:reachfolk
-			any_parent_culture_or_above = {
-				this = culture:reachfolk
-			}
-		}	
+		always = no
 	}
 
 	unlock_maa = witch_knight

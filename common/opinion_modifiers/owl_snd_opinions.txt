@@ -1,0 +1,10 @@
+# Thrall Opinion of Master
+owl_snd_vampire_thrall_opinion = {
+	opinion = 300
+	imprisonment_reason = yes
+	banish_reason = yes
+	execute_reason = yes
+	revoke_title_reason = yes
+	obedient = yes
+	non_interference = yes
+}

@@ -1,0 +1,5 @@
+
+owl_snd_vampire_thrall_hook= {
+	strong = yes
+	expiration_days = -1	
+}
